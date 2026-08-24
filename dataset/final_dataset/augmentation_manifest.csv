@@ -1,0 +1,1001 @@
+filename,type,source_image,augmentations_applied
+classA_base_0000.png,original,classA_gen_0000.png,
+classA_base_0001.png,original,classA_gen_0001.png,
+classA_base_0002.png,original,classA_gen_0002.png,
+classA_base_0003.png,original,classA_gen_0003.png,
+classA_base_0004.png,original,classA_gen_0004.png,
+classA_base_0005.png,original,classA_gen_0005.png,
+classA_base_0006.png,original,classA_gen_0006.png,
+classA_base_0007.png,original,classA_gen_0007.png,
+classA_base_0008.png,original,classA_gen_0008.png,
+classA_base_0009.png,original,classA_gen_0009.png,
+classA_base_0010.png,original,classA_gen_0010.png,
+classA_base_0011.png,original,classA_gen_0011.png,
+classA_base_0012.png,original,classA_gen_0012.png,
+classA_base_0013.png,original,classA_gen_0013.png,
+classA_base_0014.png,original,classA_gen_0014.png,
+classA_base_0015.png,original,classA_gen_0015.png,
+classA_base_0016.png,original,classA_gen_0016.png,
+classA_base_0017.png,original,classA_gen_0017.png,
+classA_base_0018.png,original,classA_gen_0018.png,
+classA_base_0019.png,original,classA_gen_0019.png,
+classA_base_0020.png,original,classA_gen_0020.png,
+classA_base_0021.png,original,classA_gen_0021.png,
+classA_base_0022.png,original,classA_gen_0022.png,
+classA_base_0023.png,original,classA_gen_0023.png,
+classA_base_0024.png,original,classA_gen_0024.png,
+classA_base_0025.png,original,classA_gen_0025.png,
+classA_base_0026.png,original,classA_gen_0026.png,
+classA_base_0027.png,original,classA_gen_0027.png,
+classA_base_0028.png,original,classA_gen_0028.png,
+classA_base_0029.png,original,classA_gen_0029.png,
+classA_base_0030.png,original,classA_gen_0030.png,
+classA_base_0031.png,original,classA_gen_0031.png,
+classA_base_0032.png,original,classA_gen_0032.png,
+classA_base_0033.png,original,classA_gen_0033.png,
+classA_base_0034.png,original,classA_gen_0034.png,
+classA_base_0035.png,original,classA_gen_0035.png,
+classA_base_0036.png,original,classA_gen_0036.png,
+classA_base_0037.png,original,classA_gen_0037.png,
+classA_base_0038.png,original,classA_gen_0038.png,
+classA_base_0039.png,original,classA_gen_0039.png,
+classA_base_0040.png,original,classA_gen_0040.png,
+classA_base_0041.png,original,classA_gen_0041.png,
+classA_base_0042.png,original,classA_gen_0042.png,
+classA_base_0043.png,original,classA_gen_0043.png,
+classA_base_0044.png,original,classA_gen_0044.png,
+classA_base_0045.png,original,classA_gen_0045.png,
+classA_base_0046.png,original,classA_gen_0046.png,
+classA_base_0047.png,original,classA_gen_0047.png,
+classA_base_0048.png,original,classA_gen_0048.png,
+classA_base_0049.png,original,classA_gen_0049.png,
+classA_base_0050.png,original,classA_gen_0050.png,
+classA_base_0051.png,original,classA_gen_0051.png,
+classA_base_0052.png,original,classA_gen_0052.png,
+classA_base_0053.png,original,classA_gen_0053.png,
+classA_base_0054.png,original,classA_gen_0054.png,
+classA_base_0055.png,original,classA_gen_0055.png,
+classA_base_0056.png,original,classA_gen_0056.png,
+classA_base_0057.png,original,classA_gen_0057.png,
+classA_base_0058.png,original,classA_gen_0058.png,
+classA_base_0059.png,original,classA_gen_0059.png,
+classA_base_0060.png,original,classA_gen_0060.png,
+classA_base_0061.png,original,classA_gen_0061.png,
+classA_base_0062.png,original,classA_gen_0062.png,
+classA_base_0063.png,original,classA_gen_0063.png,
+classA_base_0064.png,original,classA_gen_0064.png,
+classA_base_0065.png,original,classA_gen_0065.png,
+classA_base_0066.png,original,classA_gen_0066.png,
+classA_base_0067.png,original,classA_gen_0067.png,
+classA_base_0068.png,original,classA_gen_0068.png,
+classA_base_0069.png,original,classA_gen_0069.png,
+classA_base_0070.png,original,classA_gen_0070.png,
+classA_base_0071.png,original,classA_gen_0071.png,
+classA_base_0072.png,original,classA_gen_0072.png,
+classA_base_0073.png,original,classA_gen_0073.png,
+classA_base_0074.png,original,classA_gen_0074.png,
+classA_base_0075.png,original,classA_gen_0075.png,
+classA_base_0076.png,original,classA_gen_0076.png,
+classA_base_0077.png,original,classA_gen_0077.png,
+classA_base_0078.png,original,classA_gen_0078.png,
+classA_base_0079.png,original,classA_gen_0079.png,
+classA_base_0080.png,original,classA_gen_0080.png,
+classA_base_0081.png,original,classA_gen_0081.png,
+classA_base_0082.png,original,classA_gen_0082.png,
+classA_base_0083.png,original,classA_gen_0083.png,
+classA_base_0084.png,original,classA_gen_0084.png,
+classA_base_0085.png,original,classA_gen_0085.png,
+classA_base_0086.png,original,classA_gen_0086.png,
+classA_base_0087.png,original,classA_gen_0087.png,
+classA_base_0088.png,original,classA_gen_0088.png,
+classA_base_0089.png,original,classA_gen_0089.png,
+classA_base_0090.png,original,classA_gen_0090.png,
+classA_base_0091.png,original,classA_gen_0091.png,
+classA_base_0092.png,original,classA_gen_0092.png,
+classA_base_0093.png,original,classA_gen_0093.png,
+classA_base_0094.png,original,classA_gen_0094.png,
+classA_base_0095.png,original,classA_gen_0095.png,
+classA_base_0096.png,original,classA_gen_0096.png,
+classA_base_0097.png,original,classA_gen_0097.png,
+classA_base_0098.png,original,classA_gen_0098.png,
+classA_base_0099.png,original,classA_gen_0099.png,
+classA_base_0100.png,original,classA_gen_0100.png,
+classA_base_0101.png,original,classA_gen_0101.png,
+classA_base_0102.png,original,classA_gen_0102.png,
+classA_base_0103.png,original,classA_gen_0103.png,
+classA_base_0104.png,original,classA_gen_0104.png,
+classA_base_0105.png,original,classA_gen_0105.png,
+classA_base_0106.png,original,classA_gen_0106.png,
+classA_base_0107.png,original,classA_gen_0107.png,
+classA_base_0108.png,original,classA_gen_0108.png,
+classA_base_0109.png,original,classA_gen_0109.png,
+classA_base_0110.png,original,classA_gen_0110.png,
+classA_base_0111.png,original,classA_gen_0111.png,
+classA_base_0112.png,original,classA_gen_0112.png,
+classA_base_0113.png,original,classA_gen_0113.png,
+classA_base_0114.png,original,classA_gen_0114.png,
+classA_base_0115.png,original,classA_gen_0115.png,
+classA_base_0116.png,original,classA_gen_0116.png,
+classA_base_0117.png,original,classA_gen_0117.png,
+classA_base_0118.png,original,classA_gen_0118.png,
+classA_base_0119.png,original,classA_gen_0119.png,
+classA_base_0120.png,original,classA_gen_0120.png,
+classA_base_0121.png,original,classA_gen_0121.png,
+classA_base_0122.png,original,classA_gen_0122.png,
+classA_base_0123.png,original,classA_gen_0123.png,
+classA_base_0124.png,original,classA_gen_0124.png,
+classA_base_0125.png,original,classA_gen_0125.png,
+classA_base_0126.png,original,classA_gen_0126.png,
+classA_base_0127.png,original,classA_gen_0127.png,
+classA_base_0128.png,original,classA_gen_0128.png,
+classA_base_0129.png,original,classA_gen_0129.png,
+classA_base_0130.png,original,classA_gen_0130.png,
+classA_base_0131.png,original,classA_gen_0131.png,
+classA_base_0132.png,original,classA_gen_0132.png,
+classA_base_0133.png,original,classA_gen_0133.png,
+classA_base_0134.png,original,classA_gen_0134.png,
+classA_base_0135.png,original,classA_gen_0135.png,
+classA_base_0136.png,original,classA_gen_0136.png,
+classA_base_0137.png,original,classA_gen_0137.png,
+classA_base_0138.png,original,classA_gen_0138.png,
+classA_base_0139.png,original,classA_gen_0139.png,
+classA_base_0140.png,original,classA_gen_0140.png,
+classA_base_0141.png,original,classA_gen_0141.png,
+classA_base_0142.png,original,classA_gen_0142.png,
+classA_base_0143.png,original,classA_gen_0143.png,
+classA_base_0144.png,original,classA_gen_0144.png,
+classA_base_0145.png,original,classA_gen_0145.png,
+classA_base_0146.png,original,classA_gen_0146.png,
+classA_base_0147.png,original,classA_gen_0147.png,
+classA_base_0148.png,original,classA_gen_0148.png,
+classA_base_0149.png,original,classA_gen_0149.png,
+classA_base_0150.png,original,classA_gen_0150.png,
+classA_base_0151.png,original,classA_gen_0151.png,
+classA_base_0152.png,original,classA_gen_0152.png,
+classA_base_0153.png,original,classA_gen_0153.png,
+classA_base_0154.png,original,classA_gen_0154.png,
+classA_base_0155.png,original,classA_gen_0155.png,
+classA_base_0156.png,original,classA_gen_0156.png,
+classA_base_0157.png,original,classA_gen_0157.png,
+classA_base_0158.png,original,classA_gen_0158.png,
+classA_base_0159.png,original,classA_gen_0159.png,
+classA_base_0160.png,original,classA_gen_0160.png,
+classA_base_0161.png,original,classA_gen_0161.png,
+classA_base_0162.png,original,classA_gen_0162.png,
+classA_base_0163.png,original,classA_gen_0163.png,
+classA_base_0164.png,original,classA_gen_0164.png,
+classA_base_0165.png,original,classA_gen_0165.png,
+classA_base_0166.png,original,classA_gen_0166.png,
+classA_base_0167.png,original,classA_gen_0167.png,
+classA_base_0168.png,original,classA_gen_0168.png,
+classA_base_0169.png,original,classA_gen_0169.png,
+classA_base_0170.png,original,classA_gen_0170.png,
+classA_base_0171.png,original,classA_gen_0171.png,
+classA_base_0172.png,original,classA_gen_0172.png,
+classA_base_0173.png,original,classA_gen_0173.png,
+classA_base_0174.png,original,classA_gen_0174.png,
+classA_base_0175.png,original,classA_gen_0175.png,
+classA_base_0176.png,original,classA_gen_0176.png,
+classA_base_0177.png,original,classA_gen_0177.png,
+classA_base_0178.png,original,classA_gen_0178.png,
+classA_base_0179.png,original,classA_gen_0179.png,
+classA_base_0180.png,original,classA_gen_0180.png,
+classA_base_0181.png,original,classA_gen_0181.png,
+classA_base_0182.png,original,classA_gen_0182.png,
+classA_base_0183.png,original,classA_gen_0183.png,
+classA_base_0184.png,original,classA_gen_0184.png,
+classA_base_0185.png,original,classA_gen_0185.png,
+classA_base_0186.png,original,classA_gen_0186.png,
+classA_base_0187.png,original,classA_gen_0187.png,
+classA_base_0188.png,original,classA_gen_0188.png,
+classA_base_0189.png,original,classA_gen_0189.png,
+classA_base_0190.png,original,classA_gen_0190.png,
+classA_base_0191.png,original,classA_gen_0191.png,
+classA_base_0192.png,original,classA_gen_0192.png,
+classA_base_0193.png,original,classA_gen_0193.png,
+classA_base_0194.png,original,classA_gen_0194.png,
+classA_base_0195.png,original,classA_gen_0195.png,
+classA_base_0196.png,original,classA_gen_0196.png,
+classA_base_0197.png,original,classA_gen_0197.png,
+classA_base_0198.png,original,classA_gen_0198.png,
+classA_base_0199.png,original,classA_gen_0199.png,
+classA_base_0200.png,original,classA_gen_0200.png,
+classA_base_0201.png,original,classA_gen_0201.png,
+classA_base_0202.png,original,classA_gen_0202.png,
+classA_base_0203.png,original,classA_gen_0203.png,
+classA_base_0204.png,original,classA_gen_0204.png,
+classA_base_0205.png,original,classA_gen_0205.png,
+classA_base_0206.png,original,classA_gen_0206.png,
+classA_base_0207.png,original,classA_gen_0207.png,
+classA_base_0208.png,original,classA_gen_0208.png,
+classA_base_0209.png,original,classA_gen_0209.png,
+classA_base_0210.png,original,classA_gen_0210.png,
+classA_base_0211.png,original,classA_gen_0211.png,
+classA_base_0212.png,original,classA_gen_0212.png,
+classA_base_0213.png,original,classA_gen_0213.png,
+classA_base_0214.png,original,classA_gen_0214.png,
+classA_base_0215.png,original,classA_gen_0215.png,
+classA_base_0216.png,original,classA_gen_0216.png,
+classA_base_0217.png,original,classA_gen_0217.png,
+classA_base_0218.png,original,classA_gen_0218.png,
+classA_base_0219.png,original,classA_gen_0219.png,
+classA_base_0220.png,original,classA_gen_0220.png,
+classA_base_0221.png,original,classA_gen_0221.png,
+classA_base_0222.png,original,classA_gen_0222.png,
+classA_base_0223.png,original,classA_gen_0223.png,
+classA_base_0224.png,original,classA_gen_0224.png,
+classA_base_0225.png,original,classA_gen_0225.png,
+classA_base_0226.png,original,classA_gen_0226.png,
+classA_base_0227.png,original,classA_gen_0227.png,
+classA_base_0228.png,original,classA_gen_0228.png,
+classA_base_0229.png,original,classA_gen_0229.png,
+classA_base_0230.png,original,classA_gen_0230.png,
+classA_base_0231.png,original,classA_gen_0231.png,
+classA_base_0232.png,original,classA_gen_0232.png,
+classA_base_0233.png,original,classA_gen_0233.png,
+classA_base_0234.png,original,classA_gen_0234.png,
+classA_base_0235.png,original,classA_gen_0235.png,
+classA_base_0236.png,original,classA_gen_0236.png,
+classA_base_0237.png,original,classA_gen_0237.png,
+classA_base_0238.png,original,classA_gen_0238.png,
+classA_base_0239.png,original,classA_gen_0239.png,
+classA_base_0240.png,original,classA_gen_0240.png,
+classA_base_0241.png,original,classA_gen_0241.png,
+classA_base_0242.png,original,classA_gen_0242.png,
+classA_base_0243.png,original,classA_gen_0243.png,
+classA_base_0244.png,original,classA_gen_0244.png,
+classA_base_0245.png,original,classA_gen_0245.png,
+classA_base_0246.png,original,classA_gen_0246.png,
+classA_base_0247.png,original,classA_gen_0247.png,
+classA_base_0248.png,original,classA_gen_0248.png,
+classA_base_0249.png,original,classA_gen_0249.png,
+classA_base_0250.png,original,classA_gen_0250.png,
+classA_base_0251.png,original,classA_gen_0251.png,
+classA_base_0252.png,original,classA_gen_0252.png,
+classA_base_0253.png,original,classA_gen_0253.png,
+classA_base_0254.png,original,classA_gen_0254.png,
+classA_base_0255.png,original,classA_gen_0255.png,
+classA_base_0256.png,original,classA_gen_0256.png,
+classA_base_0257.png,original,classA_gen_0257.png,
+classA_base_0258.png,original,classA_gen_0258.png,
+classA_base_0259.png,original,classA_gen_0259.png,
+classA_base_0260.png,original,classA_gen_0260.png,
+classA_base_0261.png,original,classA_gen_0261.png,
+classA_base_0262.png,original,classA_gen_0262.png,
+classA_base_0263.png,original,classA_gen_0263.png,
+classA_base_0264.png,original,classA_gen_0264.png,
+classA_base_0265.png,original,classA_gen_0265.png,
+classA_base_0266.png,original,classA_gen_0266.png,
+classA_base_0267.png,original,classA_gen_0267.png,
+classA_base_0268.png,original,classA_gen_0268.png,
+classA_base_0269.png,original,classA_gen_0269.png,
+classA_base_0270.png,original,classA_gen_0270.png,
+classA_base_0271.png,original,classA_gen_0271.png,
+classA_base_0272.png,original,classA_gen_0272.png,
+classA_base_0273.png,original,classA_gen_0273.png,
+classA_base_0274.png,original,classA_gen_0274.png,
+classA_base_0275.png,original,classA_gen_0275.png,
+classA_base_0276.png,original,classA_gen_0276.png,
+classA_base_0277.png,original,classA_gen_0277.png,
+classA_base_0278.png,original,classA_gen_0278.png,
+classA_base_0279.png,original,classA_gen_0279.png,
+classA_base_0280.png,original,classA_gen_0280.png,
+classA_base_0281.png,original,classA_gen_0281.png,
+classA_base_0282.png,original,classA_gen_0282.png,
+classA_base_0283.png,original,classA_gen_0283.png,
+classA_base_0284.png,original,classA_gen_0284.png,
+classA_base_0285.png,original,classA_gen_0285.png,
+classA_base_0286.png,original,classA_gen_0286.png,
+classA_base_0287.png,original,classA_gen_0287.png,
+classA_base_0288.png,original,classA_gen_0288.png,
+classA_base_0289.png,original,classA_gen_0289.png,
+classA_base_0290.png,original,classA_gen_0290.png,
+classA_base_0291.png,original,classA_gen_0291.png,
+classA_base_0292.png,original,classA_gen_0292.png,
+classA_base_0293.png,original,classA_gen_0293.png,
+classA_base_0294.png,original,classA_gen_0294.png,
+classA_base_0295.png,original,classA_gen_0295.png,
+classA_base_0296.png,original,classA_gen_0296.png,
+classA_base_0297.png,original,classA_gen_0297.png,
+classA_base_0298.png,original,classA_gen_0298.png,
+classA_base_0299.png,original,classA_gen_0299.png,
+classA_aug_0000.png,augmented,classA_gen_0197.png,"{'flip': True, 'rotation': {'rotation_deg': 12.55}, 'brightness': {'brightness_factor': 1.198}, 'noise': {'noise_sigma': 12.13}}"
+classA_aug_0001.png,augmented,classA_gen_0244.png,"{'flip': True, 'rotation': {'rotation_deg': -6.54}, 'brightness': {'brightness_factor': 1.153}}"
+classA_aug_0002.png,augmented,classA_gen_0128.png,"{'flip': True, 'rotation': {'rotation_deg': 6.89}}"
+classA_aug_0003.png,augmented,classA_gen_0169.png,"{'flip': True, 'rotation': {'rotation_deg': 3.33}, 'brightness': {'brightness_factor': 1.248}, 'noise': {'noise_sigma': 13.91}}"
+classA_aug_0004.png,augmented,classA_gen_0282.png,"{'flip': True, 'rotation': {'rotation_deg': 9.15}, 'brightness': {'brightness_factor': 1.029}, 'noise': {'noise_sigma': 10.17}}"
+classA_aug_0005.png,augmented,classA_gen_0007.png,{'noise': {'noise_sigma': 17.95}}
+classA_aug_0006.png,augmented,classA_gen_0000.png,"{'flip': True, 'rotation': {'rotation_deg': -9.27}, 'brightness': {'brightness_factor': 1.041}, 'noise': {'noise_sigma': 9.96}}"
+classA_aug_0007.png,augmented,classA_gen_0122.png,"{'flip': True, 'noise': {'noise_sigma': 7.93}}"
+classA_aug_0008.png,augmented,classA_gen_0041.png,"{'flip': True, 'brightness': {'brightness_factor': 1.031}, 'noise': {'noise_sigma': 12.28}}"
+classA_aug_0009.png,augmented,classA_gen_0063.png,"{'rotation': {'rotation_deg': -1.65}, 'brightness': {'brightness_factor': 1.058}, 'noise': {'noise_sigma': 13.31}}"
+classA_aug_0010.png,augmented,classA_gen_0197.png,"{'flip': True, 'brightness': {'brightness_factor': 0.814}, 'noise': {'noise_sigma': 7.85}}"
+classA_aug_0011.png,augmented,classA_gen_0095.png,{'rotation': {'rotation_deg': -0.7}}
+classA_aug_0012.png,augmented,classA_gen_0045.png,"{'flip': True, 'brightness': {'brightness_factor': 1.205}}"
+classA_aug_0013.png,augmented,classA_gen_0276.png,"{'flip': True, 'rotation': {'rotation_deg': 11.85}, 'brightness': {'brightness_factor': 1.054}, 'noise': {'noise_sigma': 11.94}}"
+classA_aug_0014.png,augmented,classA_gen_0214.png,"{'rotation': {'rotation_deg': -12.53}, 'brightness': {'brightness_factor': 1.068}, 'noise': {'noise_sigma': 13.01}}"
+classA_aug_0015.png,augmented,classA_gen_0249.png,"{'flip': True, 'rotation': {'rotation_deg': 6.94}, 'brightness': {'brightness_factor': 0.77}}"
+classA_aug_0016.png,augmented,classA_gen_0112.png,"{'rotation': {'rotation_deg': 9.48}, 'brightness': {'brightness_factor': 0.76}, 'noise': {'noise_sigma': 16.28}}"
+classA_aug_0017.png,augmented,classA_gen_0074.png,"{'flip': True, 'rotation': {'rotation_deg': 4.03}}"
+classA_aug_0018.png,augmented,classA_gen_0273.png,{'flip': True}
+classA_aug_0019.png,augmented,classA_gen_0063.png,"{'flip': True, 'brightness': {'brightness_factor': 0.755}}"
+classA_aug_0020.png,augmented,classA_gen_0059.png,{'flip': True}
+classA_aug_0021.png,augmented,classA_gen_0099.png,"{'flip': True, 'brightness': {'brightness_factor': 0.826}}"
+classA_aug_0022.png,augmented,classA_gen_0031.png,{'noise': {'noise_sigma': 7.39}}
+classA_aug_0023.png,augmented,classA_gen_0051.png,"{'flip': True, 'rotation': {'rotation_deg': 4.41}, 'noise': {'noise_sigma': 13.37}}"
+classA_aug_0024.png,augmented,classA_gen_0179.png,"{'flip': True, 'rotation': {'rotation_deg': 2.89}, 'brightness': {'brightness_factor': 1.12}, 'noise': {'noise_sigma': 13.6}}"
+classA_aug_0025.png,augmented,classA_gen_0200.png,"{'rotation': {'rotation_deg': 12.13}, 'brightness': {'brightness_factor': 0.982}}"
+classA_aug_0026.png,augmented,classA_gen_0291.png,"{'flip': True, 'brightness': {'brightness_factor': 1.173}}"
+classA_aug_0027.png,augmented,classA_gen_0081.png,"{'rotation': {'rotation_deg': -7.48}, 'noise': {'noise_sigma': 5.15}}"
+classA_aug_0028.png,augmented,classA_gen_0226.png,"{'flip': True, 'brightness': {'brightness_factor': 1.109}}"
+classA_aug_0029.png,augmented,classA_gen_0291.png,"{'rotation': {'rotation_deg': -10.4}, 'brightness': {'brightness_factor': 1.114}, 'noise': {'noise_sigma': 5.73}}"
+classA_aug_0030.png,augmented,classA_gen_0234.png,{'rotation': {'rotation_deg': 7.17}}
+classA_aug_0031.png,augmented,classA_gen_0278.png,"{'flip': True, 'brightness': {'brightness_factor': 0.911}, 'noise': {'noise_sigma': 9.4}}"
+classA_aug_0032.png,augmented,classA_gen_0147.png,"{'rotation': {'rotation_deg': -3.36}, 'brightness': {'brightness_factor': 0.949}, 'noise': {'noise_sigma': 6.34}}"
+classA_aug_0033.png,augmented,classA_gen_0041.png,{'brightness': {'brightness_factor': 1.119}}
+classA_aug_0034.png,augmented,classA_gen_0081.png,"{'rotation': {'rotation_deg': -1.56}, 'brightness': {'brightness_factor': 1.126}}"
+classA_aug_0035.png,augmented,classA_gen_0290.png,"{'flip': True, 'rotation': {'rotation_deg': -10.03}, 'brightness': {'brightness_factor': 0.738}, 'noise': {'noise_sigma': 16.11}}"
+classA_aug_0036.png,augmented,classA_gen_0080.png,"{'flip': True, 'rotation': {'rotation_deg': -0.16}, 'brightness': {'brightness_factor': 0.887}, 'noise': {'noise_sigma': 10.22}}"
+classA_aug_0037.png,augmented,classA_gen_0239.png,{'noise': {'noise_sigma': 10.02}}
+classA_aug_0038.png,augmented,classA_gen_0096.png,{'brightness': {'brightness_factor': 1.292}}
+classA_aug_0039.png,augmented,classA_gen_0205.png,"{'flip': True, 'rotation': {'rotation_deg': 6.52}, 'brightness': {'brightness_factor': 0.701}, 'noise': {'noise_sigma': 10.09}}"
+classA_aug_0040.png,augmented,classA_gen_0270.png,{'brightness': {'brightness_factor': 0.771}}
+classA_aug_0041.png,augmented,classA_gen_0101.png,"{'flip': True, 'rotation': {'rotation_deg': -11.99}, 'noise': {'noise_sigma': 13.02}}"
+classA_aug_0042.png,augmented,classA_gen_0203.png,{'flip': True}
+classA_aug_0043.png,augmented,classA_gen_0140.png,"{'flip': True, 'rotation': {'rotation_deg': -11.55}, 'brightness': {'brightness_factor': 0.793}, 'noise': {'noise_sigma': 14.32}}"
+classA_aug_0044.png,augmented,classA_gen_0009.png,{'flip': True}
+classA_aug_0045.png,augmented,classA_gen_0105.png,"{'flip': True, 'rotation': {'rotation_deg': 10.39}, 'brightness': {'brightness_factor': 1.277}}"
+classA_aug_0046.png,augmented,classA_gen_0253.png,"{'flip': True, 'rotation': {'rotation_deg': -3.73}, 'brightness': {'brightness_factor': 0.875}, 'noise': {'noise_sigma': 5.03}}"
+classA_aug_0047.png,augmented,classA_gen_0070.png,"{'rotation': {'rotation_deg': -4.87}, 'brightness': {'brightness_factor': 0.92}}"
+classA_aug_0048.png,augmented,classA_gen_0047.png,"{'flip': True, 'brightness': {'brightness_factor': 0.798}, 'noise': {'noise_sigma': 7.34}}"
+classA_aug_0049.png,augmented,classA_gen_0298.png,"{'flip': True, 'rotation': {'rotation_deg': -6.2}, 'brightness': {'brightness_factor': 0.987}}"
+classA_aug_0050.png,augmented,classA_gen_0122.png,{'rotation': {'rotation_deg': -9.61}}
+classA_aug_0051.png,augmented,classA_gen_0267.png,{'rotation': {'rotation_deg': -2.9}}
+classA_aug_0052.png,augmented,classA_gen_0168.png,"{'flip': True, 'rotation': {'rotation_deg': 1.82}, 'noise': {'noise_sigma': 7.34}}"
+classA_aug_0053.png,augmented,classA_gen_0246.png,"{'flip': True, 'rotation': {'rotation_deg': -11.52}, 'brightness': {'brightness_factor': 0.999}, 'noise': {'noise_sigma': 14.75}}"
+classA_aug_0054.png,augmented,classA_gen_0019.png,"{'flip': True, 'rotation': {'rotation_deg': 12.59}, 'noise': {'noise_sigma': 6.43}}"
+classA_aug_0055.png,augmented,classA_gen_0289.png,"{'flip': True, 'rotation': {'rotation_deg': 7.5}, 'brightness': {'brightness_factor': 0.737}, 'noise': {'noise_sigma': 14.06}}"
+classA_aug_0056.png,augmented,classA_gen_0004.png,{'noise': {'noise_sigma': 7.45}}
+classA_aug_0057.png,augmented,classA_gen_0284.png,"{'flip': True, 'brightness': {'brightness_factor': 0.954}, 'noise': {'noise_sigma': 9.01}}"
+classA_aug_0058.png,augmented,classA_gen_0188.png,"{'rotation': {'rotation_deg': 8.31}, 'noise': {'noise_sigma': 9.82}}"
+classA_aug_0059.png,augmented,classA_gen_0220.png,"{'flip': True, 'rotation': {'rotation_deg': -13.08}}"
+classA_aug_0060.png,augmented,classA_gen_0014.png,"{'flip': True, 'rotation': {'rotation_deg': -7.31}, 'brightness': {'brightness_factor': 1.085}, 'noise': {'noise_sigma': 13.83}}"
+classA_aug_0061.png,augmented,classA_gen_0110.png,"{'flip': True, 'noise': {'noise_sigma': 16.49}}"
+classA_aug_0062.png,augmented,classA_gen_0234.png,"{'flip': True, 'rotation': {'rotation_deg': 14.66}, 'brightness': {'brightness_factor': 1.29}, 'noise': {'noise_sigma': 12.24}}"
+classA_aug_0063.png,augmented,classA_gen_0075.png,"{'flip': True, 'rotation': {'rotation_deg': 10.01}, 'brightness': {'brightness_factor': 1.299}, 'noise': {'noise_sigma': 11.21}}"
+classA_aug_0064.png,augmented,classA_gen_0103.png,"{'flip': True, 'brightness': {'brightness_factor': 1.123}}"
+classA_aug_0065.png,augmented,classA_gen_0162.png,"{'flip': True, 'rotation': {'rotation_deg': 11.23}, 'noise': {'noise_sigma': 17.01}}"
+classA_aug_0066.png,augmented,classA_gen_0079.png,"{'flip': True, 'rotation': {'rotation_deg': 9.0}, 'brightness': {'brightness_factor': 1.01}, 'noise': {'noise_sigma': 8.54}}"
+classA_aug_0067.png,augmented,classA_gen_0020.png,{'brightness': {'brightness_factor': 0.778}}
+classA_aug_0068.png,augmented,classA_gen_0153.png,{'noise': {'noise_sigma': 8.91}}
+classA_aug_0069.png,augmented,classA_gen_0169.png,"{'rotation': {'rotation_deg': -1.18}, 'brightness': {'brightness_factor': 0.923}}"
+classA_aug_0070.png,augmented,classA_gen_0195.png,{'flip': True}
+classA_aug_0071.png,augmented,classA_gen_0265.png,{'noise': {'noise_sigma': 17.0}}
+classA_aug_0072.png,augmented,classA_gen_0105.png,"{'rotation': {'rotation_deg': 3.22}, 'brightness': {'brightness_factor': 0.84}, 'noise': {'noise_sigma': 10.91}}"
+classA_aug_0073.png,augmented,classA_gen_0010.png,{'brightness': {'brightness_factor': 0.881}}
+classA_aug_0074.png,augmented,classA_gen_0291.png,"{'flip': True, 'rotation': {'rotation_deg': 10.8}, 'brightness': {'brightness_factor': 1.266}}"
+classA_aug_0075.png,augmented,classA_gen_0155.png,"{'flip': True, 'rotation': {'rotation_deg': 4.23}, 'brightness': {'brightness_factor': 0.776}, 'noise': {'noise_sigma': 10.47}}"
+classA_aug_0076.png,augmented,classA_gen_0146.png,"{'flip': True, 'brightness': {'brightness_factor': 0.951}, 'noise': {'noise_sigma': 6.52}}"
+classA_aug_0077.png,augmented,classA_gen_0251.png,{'brightness': {'brightness_factor': 1.186}}
+classA_aug_0078.png,augmented,classA_gen_0180.png,"{'flip': True, 'rotation': {'rotation_deg': -1.23}, 'brightness': {'brightness_factor': 0.761}, 'noise': {'noise_sigma': 15.1}}"
+classA_aug_0079.png,augmented,classA_gen_0077.png,{'flip': True}
+classA_aug_0080.png,augmented,classA_gen_0067.png,"{'flip': True, 'rotation': {'rotation_deg': -9.15}, 'brightness': {'brightness_factor': 1.17}}"
+classA_aug_0081.png,augmented,classA_gen_0251.png,{'flip': True}
+classA_aug_0082.png,augmented,classA_gen_0239.png,"{'flip': True, 'rotation': {'rotation_deg': 8.66}, 'brightness': {'brightness_factor': 0.776}}"
+classA_aug_0083.png,augmented,classA_gen_0198.png,"{'flip': True, 'rotation': {'rotation_deg': -13.85}, 'noise': {'noise_sigma': 12.68}}"
+classA_aug_0084.png,augmented,classA_gen_0200.png,"{'flip': True, 'rotation': {'rotation_deg': 8.69}, 'brightness': {'brightness_factor': 0.745}, 'noise': {'noise_sigma': 16.0}}"
+classA_aug_0085.png,augmented,classA_gen_0022.png,{'noise': {'noise_sigma': 11.05}}
+classA_aug_0086.png,augmented,classA_gen_0130.png,{'brightness': {'brightness_factor': 0.838}}
+classA_aug_0087.png,augmented,classA_gen_0257.png,"{'flip': True, 'rotation': {'rotation_deg': 11.76}, 'brightness': {'brightness_factor': 0.953}, 'noise': {'noise_sigma': 13.86}}"
+classA_aug_0088.png,augmented,classA_gen_0043.png,{'noise': {'noise_sigma': 12.8}}
+classA_aug_0089.png,augmented,classA_gen_0032.png,{'noise': {'noise_sigma': 13.22}}
+classA_aug_0090.png,augmented,classA_gen_0079.png,{'noise': {'noise_sigma': 15.45}}
+classA_aug_0091.png,augmented,classA_gen_0220.png,"{'flip': True, 'rotation': {'rotation_deg': -12.64}, 'brightness': {'brightness_factor': 0.742}, 'noise': {'noise_sigma': 12.63}}"
+classA_aug_0092.png,augmented,classA_gen_0183.png,{'rotation': {'rotation_deg': -4.56}}
+classA_aug_0093.png,augmented,classA_gen_0005.png,"{'flip': True, 'rotation': {'rotation_deg': 2.9}}"
+classA_aug_0094.png,augmented,classA_gen_0073.png,"{'flip': True, 'noise': {'noise_sigma': 5.51}}"
+classA_aug_0095.png,augmented,classA_gen_0063.png,{'rotation': {'rotation_deg': -3.93}}
+classA_aug_0096.png,augmented,classA_gen_0012.png,"{'flip': True, 'brightness': {'brightness_factor': 0.972}}"
+classA_aug_0097.png,augmented,classA_gen_0244.png,"{'flip': True, 'rotation': {'rotation_deg': 14.0}, 'noise': {'noise_sigma': 12.69}}"
+classA_aug_0098.png,augmented,classA_gen_0185.png,"{'rotation': {'rotation_deg': 13.11}, 'brightness': {'brightness_factor': 1.275}, 'noise': {'noise_sigma': 6.34}}"
+classA_aug_0099.png,augmented,classA_gen_0167.png,"{'flip': True, 'noise': {'noise_sigma': 5.56}}"
+classA_aug_0100.png,augmented,classA_gen_0273.png,"{'flip': True, 'brightness': {'brightness_factor': 1.267}, 'noise': {'noise_sigma': 14.98}}"
+classA_aug_0101.png,augmented,classA_gen_0114.png,"{'flip': True, 'rotation': {'rotation_deg': -6.27}, 'brightness': {'brightness_factor': 0.952}}"
+classA_aug_0102.png,augmented,classA_gen_0023.png,"{'flip': True, 'brightness': {'brightness_factor': 0.747}}"
+classA_aug_0103.png,augmented,classA_gen_0037.png,"{'brightness': {'brightness_factor': 1.03}, 'noise': {'noise_sigma': 12.16}}"
+classA_aug_0104.png,augmented,classA_gen_0072.png,"{'flip': True, 'rotation': {'rotation_deg': -7.56}, 'brightness': {'brightness_factor': 1.08}, 'noise': {'noise_sigma': 10.95}}"
+classA_aug_0105.png,augmented,classA_gen_0270.png,{'noise': {'noise_sigma': 17.82}}
+classA_aug_0106.png,augmented,classA_gen_0209.png,{'noise': {'noise_sigma': 17.59}}
+classA_aug_0107.png,augmented,classA_gen_0164.png,"{'flip': True, 'rotation': {'rotation_deg': -12.27}, 'brightness': {'brightness_factor': 0.811}, 'noise': {'noise_sigma': 8.96}}"
+classA_aug_0108.png,augmented,classA_gen_0055.png,"{'flip': True, 'rotation': {'rotation_deg': 8.87}, 'noise': {'noise_sigma': 8.08}}"
+classA_aug_0109.png,augmented,classA_gen_0228.png,"{'flip': True, 'rotation': {'rotation_deg': -7.56}, 'brightness': {'brightness_factor': 0.972}, 'noise': {'noise_sigma': 14.13}}"
+classA_aug_0110.png,augmented,classA_gen_0267.png,"{'rotation': {'rotation_deg': 3.95}, 'brightness': {'brightness_factor': 0.752}}"
+classA_aug_0111.png,augmented,classA_gen_0104.png,"{'flip': True, 'rotation': {'rotation_deg': 3.56}, 'brightness': {'brightness_factor': 0.705}}"
+classA_aug_0112.png,augmented,classA_gen_0152.png,{'rotation': {'rotation_deg': 1.36}}
+classA_aug_0113.png,augmented,classA_gen_0079.png,"{'flip': True, 'rotation': {'rotation_deg': 1.31}, 'brightness': {'brightness_factor': 0.943}, 'noise': {'noise_sigma': 14.42}}"
+classA_aug_0114.png,augmented,classA_gen_0011.png,{'rotation': {'rotation_deg': 11.51}}
+classA_aug_0115.png,augmented,classA_gen_0020.png,{'rotation': {'rotation_deg': -3.05}}
+classA_aug_0116.png,augmented,classA_gen_0297.png,"{'flip': True, 'rotation': {'rotation_deg': -6.5}, 'brightness': {'brightness_factor': 1.153}, 'noise': {'noise_sigma': 8.64}}"
+classA_aug_0117.png,augmented,classA_gen_0100.png,{'flip': True}
+classA_aug_0118.png,augmented,classA_gen_0036.png,"{'rotation': {'rotation_deg': -11.45}, 'brightness': {'brightness_factor': 1.216}, 'noise': {'noise_sigma': 10.23}}"
+classA_aug_0119.png,augmented,classA_gen_0083.png,{'noise': {'noise_sigma': 8.89}}
+classA_aug_0120.png,augmented,classA_gen_0148.png,"{'flip': True, 'rotation': {'rotation_deg': 0.94}, 'brightness': {'brightness_factor': 0.946}}"
+classA_aug_0121.png,augmented,classA_gen_0278.png,"{'flip': True, 'rotation': {'rotation_deg': 2.05}, 'brightness': {'brightness_factor': 0.783}, 'noise': {'noise_sigma': 10.66}}"
+classA_aug_0122.png,augmented,classA_gen_0063.png,{'noise': {'noise_sigma': 15.41}}
+classA_aug_0123.png,augmented,classA_gen_0205.png,"{'flip': True, 'rotation': {'rotation_deg': 3.96}, 'brightness': {'brightness_factor': 1.145}, 'noise': {'noise_sigma': 6.67}}"
+classA_aug_0124.png,augmented,classA_gen_0111.png,"{'flip': True, 'rotation': {'rotation_deg': 4.56}, 'brightness': {'brightness_factor': 0.736}, 'noise': {'noise_sigma': 14.87}}"
+classA_aug_0125.png,augmented,classA_gen_0153.png,"{'flip': True, 'noise': {'noise_sigma': 11.56}}"
+classA_aug_0126.png,augmented,classA_gen_0110.png,{'rotation': {'rotation_deg': -0.85}}
+classA_aug_0127.png,augmented,classA_gen_0005.png,{'flip': True}
+classA_aug_0128.png,augmented,classA_gen_0202.png,{'rotation': {'rotation_deg': -13.76}}
+classA_aug_0129.png,augmented,classA_gen_0001.png,"{'flip': True, 'rotation': {'rotation_deg': -10.78}, 'noise': {'noise_sigma': 8.67}}"
+classA_aug_0130.png,augmented,classA_gen_0293.png,"{'flip': True, 'brightness': {'brightness_factor': 0.977}, 'noise': {'noise_sigma': 10.3}}"
+classA_aug_0131.png,augmented,classA_gen_0169.png,"{'flip': True, 'rotation': {'rotation_deg': -10.56}, 'brightness': {'brightness_factor': 1.26}, 'noise': {'noise_sigma': 9.35}}"
+classA_aug_0132.png,augmented,classA_gen_0075.png,"{'flip': True, 'rotation': {'rotation_deg': -1.68}, 'brightness': {'brightness_factor': 1.174}}"
+classA_aug_0133.png,augmented,classA_gen_0199.png,"{'flip': True, 'rotation': {'rotation_deg': -1.82}, 'brightness': {'brightness_factor': 0.823}, 'noise': {'noise_sigma': 9.43}}"
+classA_aug_0134.png,augmented,classA_gen_0025.png,"{'flip': True, 'rotation': {'rotation_deg': -4.09}, 'brightness': {'brightness_factor': 1.146}, 'noise': {'noise_sigma': 9.34}}"
+classA_aug_0135.png,augmented,classA_gen_0088.png,"{'rotation': {'rotation_deg': -12.4}, 'noise': {'noise_sigma': 13.24}}"
+classA_aug_0136.png,augmented,classA_gen_0262.png,"{'rotation': {'rotation_deg': -13.38}, 'brightness': {'brightness_factor': 1.118}, 'noise': {'noise_sigma': 12.86}}"
+classA_aug_0137.png,augmented,classA_gen_0280.png,"{'flip': True, 'rotation': {'rotation_deg': -8.54}, 'brightness': {'brightness_factor': 0.86}, 'noise': {'noise_sigma': 15.08}}"
+classA_aug_0138.png,augmented,classA_gen_0022.png,{'brightness': {'brightness_factor': 0.91}}
+classA_aug_0139.png,augmented,classA_gen_0148.png,{'brightness': {'brightness_factor': 0.738}}
+classA_aug_0140.png,augmented,classA_gen_0219.png,"{'rotation': {'rotation_deg': 12.64}, 'noise': {'noise_sigma': 15.96}}"
+classA_aug_0141.png,augmented,classA_gen_0232.png,"{'rotation': {'rotation_deg': -11.93}, 'noise': {'noise_sigma': 12.55}}"
+classA_aug_0142.png,augmented,classA_gen_0043.png,"{'rotation': {'rotation_deg': 11.8}, 'brightness': {'brightness_factor': 0.853}, 'noise': {'noise_sigma': 11.79}}"
+classA_aug_0143.png,augmented,classA_gen_0267.png,{'brightness': {'brightness_factor': 0.921}}
+classA_aug_0144.png,augmented,classA_gen_0107.png,"{'flip': True, 'brightness': {'brightness_factor': 1.104}, 'noise': {'noise_sigma': 12.98}}"
+classA_aug_0145.png,augmented,classA_gen_0154.png,"{'rotation': {'rotation_deg': -4.68}, 'brightness': {'brightness_factor': 1.127}, 'noise': {'noise_sigma': 7.18}}"
+classA_aug_0146.png,augmented,classA_gen_0022.png,"{'flip': True, 'brightness': {'brightness_factor': 0.997}, 'noise': {'noise_sigma': 15.11}}"
+classA_aug_0147.png,augmented,classA_gen_0224.png,{'noise': {'noise_sigma': 17.24}}
+classA_aug_0148.png,augmented,classA_gen_0252.png,"{'flip': True, 'rotation': {'rotation_deg': -7.77}, 'brightness': {'brightness_factor': 1.196}, 'noise': {'noise_sigma': 11.89}}"
+classA_aug_0149.png,augmented,classA_gen_0078.png,"{'flip': True, 'rotation': {'rotation_deg': 1.77}, 'brightness': {'brightness_factor': 1.232}, 'noise': {'noise_sigma': 13.66}}"
+classA_aug_0150.png,augmented,classA_gen_0201.png,{'brightness': {'brightness_factor': 0.85}}
+classA_aug_0151.png,augmented,classA_gen_0112.png,"{'rotation': {'rotation_deg': -5.41}, 'brightness': {'brightness_factor': 0.961}}"
+classA_aug_0152.png,augmented,classA_gen_0285.png,"{'rotation': {'rotation_deg': 8.32}, 'brightness': {'brightness_factor': 1.008}, 'noise': {'noise_sigma': 6.37}}"
+classA_aug_0153.png,augmented,classA_gen_0236.png,"{'flip': True, 'rotation': {'rotation_deg': -11.44}, 'noise': {'noise_sigma': 8.71}}"
+classA_aug_0154.png,augmented,classA_gen_0050.png,"{'flip': True, 'noise': {'noise_sigma': 5.04}}"
+classA_aug_0155.png,augmented,classA_gen_0111.png,"{'flip': True, 'rotation': {'rotation_deg': 10.77}, 'brightness': {'brightness_factor': 0.773}}"
+classA_aug_0156.png,augmented,classA_gen_0139.png,{'rotation': {'rotation_deg': -8.11}}
+classA_aug_0157.png,augmented,classA_gen_0279.png,"{'flip': True, 'rotation': {'rotation_deg': -13.06}, 'brightness': {'brightness_factor': 0.885}}"
+classA_aug_0158.png,augmented,classA_gen_0167.png,"{'rotation': {'rotation_deg': -0.59}, 'noise': {'noise_sigma': 8.91}}"
+classA_aug_0159.png,augmented,classA_gen_0298.png,"{'flip': True, 'brightness': {'brightness_factor': 1.032}}"
+classA_aug_0160.png,augmented,classA_gen_0167.png,"{'flip': True, 'brightness': {'brightness_factor': 0.793}, 'noise': {'noise_sigma': 17.34}}"
+classA_aug_0161.png,augmented,classA_gen_0090.png,{'brightness': {'brightness_factor': 1.159}}
+classA_aug_0162.png,augmented,classA_gen_0254.png,"{'rotation': {'rotation_deg': -11.04}, 'brightness': {'brightness_factor': 0.84}}"
+classA_aug_0163.png,augmented,classA_gen_0196.png,"{'rotation': {'rotation_deg': 12.02}, 'brightness': {'brightness_factor': 0.765}, 'noise': {'noise_sigma': 5.6}}"
+classA_aug_0164.png,augmented,classA_gen_0013.png,"{'rotation': {'rotation_deg': -14.62}, 'brightness': {'brightness_factor': 0.832}, 'noise': {'noise_sigma': 11.43}}"
+classA_aug_0165.png,augmented,classA_gen_0083.png,"{'flip': True, 'rotation': {'rotation_deg': -7.23}, 'brightness': {'brightness_factor': 1.063}, 'noise': {'noise_sigma': 17.48}}"
+classA_aug_0166.png,augmented,classA_gen_0097.png,"{'flip': True, 'rotation': {'rotation_deg': -8.74}, 'brightness': {'brightness_factor': 0.889}}"
+classA_aug_0167.png,augmented,classA_gen_0127.png,"{'flip': True, 'rotation': {'rotation_deg': -7.2}, 'noise': {'noise_sigma': 14.95}}"
+classA_aug_0168.png,augmented,classA_gen_0083.png,"{'flip': True, 'brightness': {'brightness_factor': 1.139}, 'noise': {'noise_sigma': 17.39}}"
+classA_aug_0169.png,augmented,classA_gen_0077.png,"{'flip': True, 'brightness': {'brightness_factor': 0.715}, 'noise': {'noise_sigma': 17.95}}"
+classA_aug_0170.png,augmented,classA_gen_0023.png,{'brightness': {'brightness_factor': 1.267}}
+classA_aug_0171.png,augmented,classA_gen_0167.png,{'flip': True}
+classA_aug_0172.png,augmented,classA_gen_0176.png,"{'flip': True, 'rotation': {'rotation_deg': -10.74}, 'brightness': {'brightness_factor': 0.887}, 'noise': {'noise_sigma': 15.61}}"
+classA_aug_0173.png,augmented,classA_gen_0168.png,"{'flip': True, 'rotation': {'rotation_deg': 1.01}, 'brightness': {'brightness_factor': 1.183}, 'noise': {'noise_sigma': 7.29}}"
+classA_aug_0174.png,augmented,classA_gen_0236.png,{'flip': True}
+classA_aug_0175.png,augmented,classA_gen_0209.png,"{'flip': True, 'rotation': {'rotation_deg': -12.61}, 'brightness': {'brightness_factor': 0.842}, 'noise': {'noise_sigma': 9.93}}"
+classA_aug_0176.png,augmented,classA_gen_0090.png,"{'flip': True, 'noise': {'noise_sigma': 17.01}}"
+classA_aug_0177.png,augmented,classA_gen_0287.png,"{'flip': True, 'brightness': {'brightness_factor': 1.257}}"
+classA_aug_0178.png,augmented,classA_gen_0053.png,"{'flip': True, 'rotation': {'rotation_deg': -4.79}, 'brightness': {'brightness_factor': 1.143}, 'noise': {'noise_sigma': 6.95}}"
+classA_aug_0179.png,augmented,classA_gen_0192.png,{'flip': True}
+classA_aug_0180.png,augmented,classA_gen_0254.png,{'rotation': {'rotation_deg': -6.22}}
+classA_aug_0181.png,augmented,classA_gen_0077.png,"{'flip': True, 'rotation': {'rotation_deg': 7.06}, 'brightness': {'brightness_factor': 0.943}, 'noise': {'noise_sigma': 17.6}}"
+classA_aug_0182.png,augmented,classA_gen_0138.png,"{'flip': True, 'rotation': {'rotation_deg': 1.51}, 'brightness': {'brightness_factor': 1.286}, 'noise': {'noise_sigma': 11.39}}"
+classA_aug_0183.png,augmented,classA_gen_0272.png,"{'flip': True, 'rotation': {'rotation_deg': 6.64}, 'brightness': {'brightness_factor': 0.942}}"
+classA_aug_0184.png,augmented,classA_gen_0253.png,{'flip': True}
+classA_aug_0185.png,augmented,classA_gen_0139.png,{'rotation': {'rotation_deg': 5.42}}
+classA_aug_0186.png,augmented,classA_gen_0297.png,"{'rotation': {'rotation_deg': -3.42}, 'brightness': {'brightness_factor': 1.201}, 'noise': {'noise_sigma': 7.72}}"
+classA_aug_0187.png,augmented,classA_gen_0128.png,"{'flip': True, 'rotation': {'rotation_deg': 14.45}}"
+classA_aug_0188.png,augmented,classA_gen_0124.png,"{'flip': True, 'brightness': {'brightness_factor': 1.208}, 'noise': {'noise_sigma': 8.2}}"
+classA_aug_0189.png,augmented,classA_gen_0004.png,{'brightness': {'brightness_factor': 1.271}}
+classA_aug_0190.png,augmented,classA_gen_0185.png,"{'rotation': {'rotation_deg': 8.48}, 'brightness': {'brightness_factor': 1.06}, 'noise': {'noise_sigma': 10.76}}"
+classA_aug_0191.png,augmented,classA_gen_0087.png,{'brightness': {'brightness_factor': 1.041}}
+classA_aug_0192.png,augmented,classA_gen_0226.png,"{'flip': True, 'rotation': {'rotation_deg': 13.46}}"
+classA_aug_0193.png,augmented,classA_gen_0245.png,"{'flip': True, 'brightness': {'brightness_factor': 0.867}, 'noise': {'noise_sigma': 15.43}}"
+classA_aug_0194.png,augmented,classA_gen_0089.png,"{'flip': True, 'rotation': {'rotation_deg': 4.18}}"
+classA_aug_0195.png,augmented,classA_gen_0296.png,{'noise': {'noise_sigma': 12.08}}
+classA_aug_0196.png,augmented,classA_gen_0222.png,"{'flip': True, 'rotation': {'rotation_deg': -2.14}, 'brightness': {'brightness_factor': 1.295}}"
+classA_aug_0197.png,augmented,classA_gen_0143.png,"{'flip': True, 'rotation': {'rotation_deg': 6.17}, 'brightness': {'brightness_factor': 0.959}}"
+classA_aug_0198.png,augmented,classA_gen_0072.png,{'brightness': {'brightness_factor': 1.171}}
+classA_aug_0199.png,augmented,classA_gen_0288.png,"{'flip': True, 'rotation': {'rotation_deg': 4.1}, 'brightness': {'brightness_factor': 1.179}, 'noise': {'noise_sigma': 11.48}}"
+classB_base_0000.png,original,classA_gen_0000.png,
+classB_base_0001.png,original,classA_gen_0001.png,
+classB_base_0002.png,original,classA_gen_0002.png,
+classB_base_0003.png,original,classA_gen_0003.png,
+classB_base_0004.png,original,classA_gen_0004.png,
+classB_base_0005.png,original,classA_gen_0005.png,
+classB_base_0006.png,original,classA_gen_0006.png,
+classB_base_0007.png,original,classA_gen_0007.png,
+classB_base_0008.png,original,classA_gen_0008.png,
+classB_base_0009.png,original,classA_gen_0009.png,
+classB_base_0010.png,original,classA_gen_0010.png,
+classB_base_0011.png,original,classA_gen_0011.png,
+classB_base_0012.png,original,classA_gen_0012.png,
+classB_base_0013.png,original,classA_gen_0013.png,
+classB_base_0014.png,original,classA_gen_0014.png,
+classB_base_0015.png,original,classA_gen_0015.png,
+classB_base_0016.png,original,classA_gen_0016.png,
+classB_base_0017.png,original,classA_gen_0017.png,
+classB_base_0018.png,original,classA_gen_0018.png,
+classB_base_0019.png,original,classA_gen_0019.png,
+classB_base_0020.png,original,classA_gen_0020.png,
+classB_base_0021.png,original,classA_gen_0021.png,
+classB_base_0022.png,original,classA_gen_0022.png,
+classB_base_0023.png,original,classA_gen_0023.png,
+classB_base_0024.png,original,classA_gen_0024.png,
+classB_base_0025.png,original,classA_gen_0025.png,
+classB_base_0026.png,original,classA_gen_0026.png,
+classB_base_0027.png,original,classA_gen_0027.png,
+classB_base_0028.png,original,classA_gen_0028.png,
+classB_base_0029.png,original,classA_gen_0029.png,
+classB_base_0030.png,original,classA_gen_0030.png,
+classB_base_0031.png,original,classA_gen_0031.png,
+classB_base_0032.png,original,classA_gen_0032.png,
+classB_base_0033.png,original,classA_gen_0033.png,
+classB_base_0034.png,original,classA_gen_0034.png,
+classB_base_0035.png,original,classA_gen_0035.png,
+classB_base_0036.png,original,classA_gen_0036.png,
+classB_base_0037.png,original,classA_gen_0037.png,
+classB_base_0038.png,original,classA_gen_0038.png,
+classB_base_0039.png,original,classA_gen_0039.png,
+classB_base_0040.png,original,classA_gen_0040.png,
+classB_base_0041.png,original,classA_gen_0041.png,
+classB_base_0042.png,original,classA_gen_0042.png,
+classB_base_0043.png,original,classA_gen_0043.png,
+classB_base_0044.png,original,classA_gen_0044.png,
+classB_base_0045.png,original,classA_gen_0045.png,
+classB_base_0046.png,original,classA_gen_0046.png,
+classB_base_0047.png,original,classA_gen_0047.png,
+classB_base_0048.png,original,classA_gen_0048.png,
+classB_base_0049.png,original,classA_gen_0049.png,
+classB_base_0050.png,original,classA_gen_0050.png,
+classB_base_0051.png,original,classA_gen_0051.png,
+classB_base_0052.png,original,classA_gen_0052.png,
+classB_base_0053.png,original,classA_gen_0053.png,
+classB_base_0054.png,original,classA_gen_0054.png,
+classB_base_0055.png,original,classA_gen_0055.png,
+classB_base_0056.png,original,classA_gen_0056.png,
+classB_base_0057.png,original,classA_gen_0057.png,
+classB_base_0058.png,original,classA_gen_0058.png,
+classB_base_0059.png,original,classA_gen_0059.png,
+classB_base_0060.png,original,classA_gen_0060.png,
+classB_base_0061.png,original,classA_gen_0061.png,
+classB_base_0062.png,original,classA_gen_0062.png,
+classB_base_0063.png,original,classA_gen_0063.png,
+classB_base_0064.png,original,classA_gen_0064.png,
+classB_base_0065.png,original,classA_gen_0065.png,
+classB_base_0066.png,original,classA_gen_0066.png,
+classB_base_0067.png,original,classA_gen_0067.png,
+classB_base_0068.png,original,classA_gen_0068.png,
+classB_base_0069.png,original,classA_gen_0069.png,
+classB_base_0070.png,original,classA_gen_0070.png,
+classB_base_0071.png,original,classA_gen_0071.png,
+classB_base_0072.png,original,classA_gen_0072.png,
+classB_base_0073.png,original,classA_gen_0073.png,
+classB_base_0074.png,original,classA_gen_0074.png,
+classB_base_0075.png,original,classA_gen_0075.png,
+classB_base_0076.png,original,classA_gen_0076.png,
+classB_base_0077.png,original,classA_gen_0077.png,
+classB_base_0078.png,original,classA_gen_0078.png,
+classB_base_0079.png,original,classA_gen_0079.png,
+classB_base_0080.png,original,classA_gen_0080.png,
+classB_base_0081.png,original,classA_gen_0081.png,
+classB_base_0082.png,original,classA_gen_0082.png,
+classB_base_0083.png,original,classA_gen_0083.png,
+classB_base_0084.png,original,classA_gen_0084.png,
+classB_base_0085.png,original,classA_gen_0085.png,
+classB_base_0086.png,original,classA_gen_0086.png,
+classB_base_0087.png,original,classA_gen_0087.png,
+classB_base_0088.png,original,classA_gen_0088.png,
+classB_base_0089.png,original,classA_gen_0089.png,
+classB_base_0090.png,original,classA_gen_0090.png,
+classB_base_0091.png,original,classA_gen_0091.png,
+classB_base_0092.png,original,classA_gen_0092.png,
+classB_base_0093.png,original,classA_gen_0093.png,
+classB_base_0094.png,original,classA_gen_0094.png,
+classB_base_0095.png,original,classA_gen_0095.png,
+classB_base_0096.png,original,classA_gen_0096.png,
+classB_base_0097.png,original,classA_gen_0097.png,
+classB_base_0098.png,original,classA_gen_0098.png,
+classB_base_0099.png,original,classA_gen_0099.png,
+classB_base_0100.png,original,classA_gen_0100.png,
+classB_base_0101.png,original,classA_gen_0101.png,
+classB_base_0102.png,original,classA_gen_0102.png,
+classB_base_0103.png,original,classA_gen_0103.png,
+classB_base_0104.png,original,classA_gen_0104.png,
+classB_base_0105.png,original,classA_gen_0105.png,
+classB_base_0106.png,original,classA_gen_0106.png,
+classB_base_0107.png,original,classA_gen_0107.png,
+classB_base_0108.png,original,classA_gen_0108.png,
+classB_base_0109.png,original,classA_gen_0109.png,
+classB_base_0110.png,original,classA_gen_0110.png,
+classB_base_0111.png,original,classA_gen_0111.png,
+classB_base_0112.png,original,classA_gen_0112.png,
+classB_base_0113.png,original,classA_gen_0113.png,
+classB_base_0114.png,original,classA_gen_0114.png,
+classB_base_0115.png,original,classA_gen_0115.png,
+classB_base_0116.png,original,classA_gen_0116.png,
+classB_base_0117.png,original,classA_gen_0117.png,
+classB_base_0118.png,original,classA_gen_0118.png,
+classB_base_0119.png,original,classA_gen_0119.png,
+classB_base_0120.png,original,classA_gen_0120.png,
+classB_base_0121.png,original,classA_gen_0121.png,
+classB_base_0122.png,original,classA_gen_0122.png,
+classB_base_0123.png,original,classA_gen_0123.png,
+classB_base_0124.png,original,classA_gen_0124.png,
+classB_base_0125.png,original,classA_gen_0125.png,
+classB_base_0126.png,original,classA_gen_0126.png,
+classB_base_0127.png,original,classA_gen_0127.png,
+classB_base_0128.png,original,classA_gen_0128.png,
+classB_base_0129.png,original,classA_gen_0129.png,
+classB_base_0130.png,original,classA_gen_0130.png,
+classB_base_0131.png,original,classA_gen_0131.png,
+classB_base_0132.png,original,classA_gen_0132.png,
+classB_base_0133.png,original,classA_gen_0133.png,
+classB_base_0134.png,original,classA_gen_0134.png,
+classB_base_0135.png,original,classA_gen_0135.png,
+classB_base_0136.png,original,classA_gen_0136.png,
+classB_base_0137.png,original,classA_gen_0137.png,
+classB_base_0138.png,original,classA_gen_0138.png,
+classB_base_0139.png,original,classA_gen_0139.png,
+classB_base_0140.png,original,classA_gen_0140.png,
+classB_base_0141.png,original,classA_gen_0141.png,
+classB_base_0142.png,original,classA_gen_0142.png,
+classB_base_0143.png,original,classA_gen_0143.png,
+classB_base_0144.png,original,classA_gen_0144.png,
+classB_base_0145.png,original,classA_gen_0145.png,
+classB_base_0146.png,original,classA_gen_0146.png,
+classB_base_0147.png,original,classA_gen_0147.png,
+classB_base_0148.png,original,classA_gen_0148.png,
+classB_base_0149.png,original,classA_gen_0149.png,
+classB_base_0150.png,original,classA_gen_0150.png,
+classB_base_0151.png,original,classA_gen_0151.png,
+classB_base_0152.png,original,classA_gen_0152.png,
+classB_base_0153.png,original,classA_gen_0153.png,
+classB_base_0154.png,original,classA_gen_0154.png,
+classB_base_0155.png,original,classA_gen_0155.png,
+classB_base_0156.png,original,classA_gen_0156.png,
+classB_base_0157.png,original,classA_gen_0157.png,
+classB_base_0158.png,original,classA_gen_0158.png,
+classB_base_0159.png,original,classA_gen_0159.png,
+classB_base_0160.png,original,classA_gen_0160.png,
+classB_base_0161.png,original,classA_gen_0161.png,
+classB_base_0162.png,original,classA_gen_0162.png,
+classB_base_0163.png,original,classA_gen_0163.png,
+classB_base_0164.png,original,classA_gen_0164.png,
+classB_base_0165.png,original,classA_gen_0165.png,
+classB_base_0166.png,original,classA_gen_0166.png,
+classB_base_0167.png,original,classA_gen_0167.png,
+classB_base_0168.png,original,classA_gen_0168.png,
+classB_base_0169.png,original,classA_gen_0169.png,
+classB_base_0170.png,original,classA_gen_0170.png,
+classB_base_0171.png,original,classA_gen_0171.png,
+classB_base_0172.png,original,classA_gen_0172.png,
+classB_base_0173.png,original,classA_gen_0173.png,
+classB_base_0174.png,original,classA_gen_0174.png,
+classB_base_0175.png,original,classA_gen_0175.png,
+classB_base_0176.png,original,classA_gen_0176.png,
+classB_base_0177.png,original,classA_gen_0177.png,
+classB_base_0178.png,original,classA_gen_0178.png,
+classB_base_0179.png,original,classA_gen_0179.png,
+classB_base_0180.png,original,classA_gen_0180.png,
+classB_base_0181.png,original,classA_gen_0181.png,
+classB_base_0182.png,original,classA_gen_0182.png,
+classB_base_0183.png,original,classA_gen_0183.png,
+classB_base_0184.png,original,classA_gen_0184.png,
+classB_base_0185.png,original,classA_gen_0185.png,
+classB_base_0186.png,original,classA_gen_0186.png,
+classB_base_0187.png,original,classA_gen_0187.png,
+classB_base_0188.png,original,classA_gen_0188.png,
+classB_base_0189.png,original,classA_gen_0189.png,
+classB_base_0190.png,original,classA_gen_0190.png,
+classB_base_0191.png,original,classA_gen_0191.png,
+classB_base_0192.png,original,classA_gen_0192.png,
+classB_base_0193.png,original,classA_gen_0193.png,
+classB_base_0194.png,original,classA_gen_0194.png,
+classB_base_0195.png,original,classA_gen_0195.png,
+classB_base_0196.png,original,classA_gen_0196.png,
+classB_base_0197.png,original,classA_gen_0197.png,
+classB_base_0198.png,original,classA_gen_0198.png,
+classB_base_0199.png,original,classA_gen_0199.png,
+classB_base_0200.png,original,classA_gen_0200.png,
+classB_base_0201.png,original,classA_gen_0201.png,
+classB_base_0202.png,original,classA_gen_0202.png,
+classB_base_0203.png,original,classA_gen_0203.png,
+classB_base_0204.png,original,classA_gen_0204.png,
+classB_base_0205.png,original,classA_gen_0205.png,
+classB_base_0206.png,original,classA_gen_0206.png,
+classB_base_0207.png,original,classA_gen_0207.png,
+classB_base_0208.png,original,classA_gen_0208.png,
+classB_base_0209.png,original,classA_gen_0209.png,
+classB_base_0210.png,original,classA_gen_0210.png,
+classB_base_0211.png,original,classA_gen_0211.png,
+classB_base_0212.png,original,classA_gen_0212.png,
+classB_base_0213.png,original,classA_gen_0213.png,
+classB_base_0214.png,original,classA_gen_0214.png,
+classB_base_0215.png,original,classA_gen_0215.png,
+classB_base_0216.png,original,classA_gen_0216.png,
+classB_base_0217.png,original,classA_gen_0217.png,
+classB_base_0218.png,original,classA_gen_0218.png,
+classB_base_0219.png,original,classA_gen_0219.png,
+classB_base_0220.png,original,classA_gen_0220.png,
+classB_base_0221.png,original,classA_gen_0221.png,
+classB_base_0222.png,original,classA_gen_0222.png,
+classB_base_0223.png,original,classA_gen_0223.png,
+classB_base_0224.png,original,classA_gen_0224.png,
+classB_base_0225.png,original,classA_gen_0225.png,
+classB_base_0226.png,original,classA_gen_0226.png,
+classB_base_0227.png,original,classA_gen_0227.png,
+classB_base_0228.png,original,classA_gen_0228.png,
+classB_base_0229.png,original,classA_gen_0229.png,
+classB_base_0230.png,original,classA_gen_0230.png,
+classB_base_0231.png,original,classA_gen_0231.png,
+classB_base_0232.png,original,classA_gen_0232.png,
+classB_base_0233.png,original,classA_gen_0233.png,
+classB_base_0234.png,original,classA_gen_0234.png,
+classB_base_0235.png,original,classA_gen_0235.png,
+classB_base_0236.png,original,classA_gen_0236.png,
+classB_base_0237.png,original,classA_gen_0237.png,
+classB_base_0238.png,original,classA_gen_0238.png,
+classB_base_0239.png,original,classA_gen_0239.png,
+classB_base_0240.png,original,classA_gen_0240.png,
+classB_base_0241.png,original,classA_gen_0241.png,
+classB_base_0242.png,original,classA_gen_0242.png,
+classB_base_0243.png,original,classA_gen_0243.png,
+classB_base_0244.png,original,classA_gen_0244.png,
+classB_base_0245.png,original,classA_gen_0245.png,
+classB_base_0246.png,original,classA_gen_0246.png,
+classB_base_0247.png,original,classA_gen_0247.png,
+classB_base_0248.png,original,classA_gen_0248.png,
+classB_base_0249.png,original,classA_gen_0249.png,
+classB_base_0250.png,original,classA_gen_0250.png,
+classB_base_0251.png,original,classA_gen_0251.png,
+classB_base_0252.png,original,classA_gen_0252.png,
+classB_base_0253.png,original,classA_gen_0253.png,
+classB_base_0254.png,original,classA_gen_0254.png,
+classB_base_0255.png,original,classA_gen_0255.png,
+classB_base_0256.png,original,classA_gen_0256.png,
+classB_base_0257.png,original,classA_gen_0257.png,
+classB_base_0258.png,original,classA_gen_0258.png,
+classB_base_0259.png,original,classA_gen_0259.png,
+classB_base_0260.png,original,classA_gen_0260.png,
+classB_base_0261.png,original,classA_gen_0261.png,
+classB_base_0262.png,original,classA_gen_0262.png,
+classB_base_0263.png,original,classA_gen_0263.png,
+classB_base_0264.png,original,classA_gen_0264.png,
+classB_base_0265.png,original,classA_gen_0265.png,
+classB_base_0266.png,original,classA_gen_0266.png,
+classB_base_0267.png,original,classA_gen_0267.png,
+classB_base_0268.png,original,classA_gen_0268.png,
+classB_base_0269.png,original,classA_gen_0269.png,
+classB_base_0270.png,original,classA_gen_0270.png,
+classB_base_0271.png,original,classA_gen_0271.png,
+classB_base_0272.png,original,classA_gen_0272.png,
+classB_base_0273.png,original,classA_gen_0273.png,
+classB_base_0274.png,original,classA_gen_0274.png,
+classB_base_0275.png,original,classA_gen_0275.png,
+classB_base_0276.png,original,classA_gen_0276.png,
+classB_base_0277.png,original,classA_gen_0277.png,
+classB_base_0278.png,original,classA_gen_0278.png,
+classB_base_0279.png,original,classA_gen_0279.png,
+classB_base_0280.png,original,classA_gen_0280.png,
+classB_base_0281.png,original,classA_gen_0281.png,
+classB_base_0282.png,original,classA_gen_0282.png,
+classB_base_0283.png,original,classA_gen_0283.png,
+classB_base_0284.png,original,classA_gen_0284.png,
+classB_base_0285.png,original,classA_gen_0285.png,
+classB_base_0286.png,original,classA_gen_0286.png,
+classB_base_0287.png,original,classA_gen_0287.png,
+classB_base_0288.png,original,classA_gen_0288.png,
+classB_base_0289.png,original,classA_gen_0289.png,
+classB_base_0290.png,original,classA_gen_0290.png,
+classB_base_0291.png,original,classA_gen_0291.png,
+classB_base_0292.png,original,classA_gen_0292.png,
+classB_base_0293.png,original,classA_gen_0293.png,
+classB_base_0294.png,original,classA_gen_0294.png,
+classB_base_0295.png,original,classA_gen_0295.png,
+classB_base_0296.png,original,classA_gen_0296.png,
+classB_base_0297.png,original,classA_gen_0297.png,
+classB_base_0298.png,original,classA_gen_0298.png,
+classB_base_0299.png,original,classA_gen_0299.png,
+classB_aug_0000.png,augmented,classA_gen_0116.png,{'rotation': {'rotation_deg': 0.87}}
+classB_aug_0001.png,augmented,classA_gen_0081.png,"{'rotation': {'rotation_deg': 6.0}, 'noise': {'noise_sigma': 5.92}}"
+classB_aug_0002.png,augmented,classA_gen_0009.png,"{'brightness': {'brightness_factor': 0.811}, 'noise': {'noise_sigma': 15.5}}"
+classB_aug_0003.png,augmented,classA_gen_0215.png,{'noise': {'noise_sigma': 8.41}}
+classB_aug_0004.png,augmented,classA_gen_0121.png,"{'flip': True, 'rotation': {'rotation_deg': 12.71}, 'brightness': {'brightness_factor': 1.257}, 'noise': {'noise_sigma': 14.63}}"
+classB_aug_0005.png,augmented,classA_gen_0202.png,"{'rotation': {'rotation_deg': 3.29}, 'brightness': {'brightness_factor': 0.754}, 'noise': {'noise_sigma': 14.62}}"
+classB_aug_0006.png,augmented,classA_gen_0015.png,"{'flip': True, 'rotation': {'rotation_deg': -3.4}, 'brightness': {'brightness_factor': 1.165}, 'noise': {'noise_sigma': 10.29}}"
+classB_aug_0007.png,augmented,classA_gen_0199.png,{'noise': {'noise_sigma': 10.79}}
+classB_aug_0008.png,augmented,classA_gen_0181.png,"{'rotation': {'rotation_deg': 9.66}, 'brightness': {'brightness_factor': 0.939}}"
+classB_aug_0009.png,augmented,classA_gen_0267.png,"{'flip': True, 'noise': {'noise_sigma': 14.17}}"
+classB_aug_0010.png,augmented,classA_gen_0289.png,"{'flip': True, 'rotation': {'rotation_deg': -9.28}, 'noise': {'noise_sigma': 12.47}}"
+classB_aug_0011.png,augmented,classA_gen_0056.png,"{'flip': True, 'rotation': {'rotation_deg': -3.22}, 'brightness': {'brightness_factor': 0.775}, 'noise': {'noise_sigma': 15.65}}"
+classB_aug_0012.png,augmented,classA_gen_0140.png,"{'flip': True, 'rotation': {'rotation_deg': 11.0}, 'brightness': {'brightness_factor': 1.007}, 'noise': {'noise_sigma': 12.0}}"
+classB_aug_0013.png,augmented,classA_gen_0083.png,"{'brightness': {'brightness_factor': 1.123}, 'noise': {'noise_sigma': 7.89}}"
+classB_aug_0014.png,augmented,classA_gen_0023.png,{'noise': {'noise_sigma': 7.84}}
+classB_aug_0015.png,augmented,classA_gen_0092.png,"{'flip': True, 'rotation': {'rotation_deg': 9.4}, 'noise': {'noise_sigma': 9.94}}"
+classB_aug_0016.png,augmented,classA_gen_0103.png,"{'rotation': {'rotation_deg': 8.47}, 'brightness': {'brightness_factor': 1.01}, 'noise': {'noise_sigma': 6.85}}"
+classB_aug_0017.png,augmented,classA_gen_0233.png,"{'rotation': {'rotation_deg': -10.42}, 'noise': {'noise_sigma': 11.11}}"
+classB_aug_0018.png,augmented,classA_gen_0299.png,"{'flip': True, 'brightness': {'brightness_factor': 1.191}}"
+classB_aug_0019.png,augmented,classA_gen_0036.png,"{'rotation': {'rotation_deg': -7.84}, 'noise': {'noise_sigma': 12.65}}"
+classB_aug_0020.png,augmented,classA_gen_0234.png,"{'rotation': {'rotation_deg': -10.95}, 'noise': {'noise_sigma': 5.38}}"
+classB_aug_0021.png,augmented,classA_gen_0284.png,{'flip': True}
+classB_aug_0022.png,augmented,classA_gen_0265.png,"{'flip': True, 'rotation': {'rotation_deg': -2.17}, 'noise': {'noise_sigma': 5.85}}"
+classB_aug_0023.png,augmented,classA_gen_0180.png,"{'flip': True, 'rotation': {'rotation_deg': -10.92}, 'brightness': {'brightness_factor': 1.255}, 'noise': {'noise_sigma': 9.53}}"
+classB_aug_0024.png,augmented,classA_gen_0093.png,"{'flip': True, 'brightness': {'brightness_factor': 1.232}}"
+classB_aug_0025.png,augmented,classA_gen_0098.png,{'noise': {'noise_sigma': 10.25}}
+classB_aug_0026.png,augmented,classA_gen_0031.png,"{'flip': True, 'rotation': {'rotation_deg': -4.26}, 'noise': {'noise_sigma': 16.66}}"
+classB_aug_0027.png,augmented,classA_gen_0039.png,"{'flip': True, 'rotation': {'rotation_deg': 5.17}, 'brightness': {'brightness_factor': 1.038}, 'noise': {'noise_sigma': 8.19}}"
+classB_aug_0028.png,augmented,classA_gen_0232.png,"{'flip': True, 'rotation': {'rotation_deg': -9.29}, 'brightness': {'brightness_factor': 0.933}, 'noise': {'noise_sigma': 12.02}}"
+classB_aug_0029.png,augmented,classA_gen_0183.png,{'flip': True}
+classB_aug_0030.png,augmented,classA_gen_0013.png,"{'flip': True, 'brightness': {'brightness_factor': 1.07}, 'noise': {'noise_sigma': 14.38}}"
+classB_aug_0031.png,augmented,classA_gen_0006.png,"{'rotation': {'rotation_deg': -0.7}, 'brightness': {'brightness_factor': 1.215}, 'noise': {'noise_sigma': 8.0}}"
+classB_aug_0032.png,augmented,classA_gen_0274.png,"{'flip': True, 'rotation': {'rotation_deg': -4.99}, 'brightness': {'brightness_factor': 1.273}, 'noise': {'noise_sigma': 12.96}}"
+classB_aug_0033.png,augmented,classA_gen_0241.png,{'brightness': {'brightness_factor': 1.245}}
+classB_aug_0034.png,augmented,classA_gen_0146.png,{'flip': True}
+classB_aug_0035.png,augmented,classA_gen_0192.png,"{'flip': True, 'rotation': {'rotation_deg': -10.18}, 'brightness': {'brightness_factor': 1.168}}"
+classB_aug_0036.png,augmented,classA_gen_0081.png,"{'flip': True, 'rotation': {'rotation_deg': -0.51}}"
+classB_aug_0037.png,augmented,classA_gen_0203.png,{'brightness': {'brightness_factor': 0.844}}
+classB_aug_0038.png,augmented,classA_gen_0144.png,"{'flip': True, 'brightness': {'brightness_factor': 0.836}, 'noise': {'noise_sigma': 11.55}}"
+classB_aug_0039.png,augmented,classA_gen_0215.png,"{'flip': True, 'rotation': {'rotation_deg': 1.95}, 'brightness': {'brightness_factor': 0.708}, 'noise': {'noise_sigma': 7.71}}"
+classB_aug_0040.png,augmented,classA_gen_0298.png,{'noise': {'noise_sigma': 14.54}}
+classB_aug_0041.png,augmented,classA_gen_0088.png,"{'flip': True, 'noise': {'noise_sigma': 10.41}}"
+classB_aug_0042.png,augmented,classA_gen_0165.png,{'flip': True}
+classB_aug_0043.png,augmented,classA_gen_0024.png,{'brightness': {'brightness_factor': 1.167}}
+classB_aug_0044.png,augmented,classA_gen_0194.png,{'noise': {'noise_sigma': 17.12}}
+classB_aug_0045.png,augmented,classA_gen_0223.png,"{'flip': True, 'brightness': {'brightness_factor': 1.006}, 'noise': {'noise_sigma': 13.16}}"
+classB_aug_0046.png,augmented,classA_gen_0273.png,"{'flip': True, 'rotation': {'rotation_deg': 13.98}, 'brightness': {'brightness_factor': 0.959}, 'noise': {'noise_sigma': 5.27}}"
+classB_aug_0047.png,augmented,classA_gen_0223.png,"{'brightness': {'brightness_factor': 0.835}, 'noise': {'noise_sigma': 14.73}}"
+classB_aug_0048.png,augmented,classA_gen_0202.png,"{'brightness': {'brightness_factor': 1.252}, 'noise': {'noise_sigma': 14.13}}"
+classB_aug_0049.png,augmented,classA_gen_0035.png,"{'rotation': {'rotation_deg': 1.27}, 'brightness': {'brightness_factor': 1.062}, 'noise': {'noise_sigma': 7.9}}"
+classB_aug_0050.png,augmented,classA_gen_0242.png,"{'flip': True, 'rotation': {'rotation_deg': 3.33}}"
+classB_aug_0051.png,augmented,classA_gen_0200.png,{'flip': True}
+classB_aug_0052.png,augmented,classA_gen_0073.png,"{'flip': True, 'rotation': {'rotation_deg': 12.74}, 'brightness': {'brightness_factor': 1.128}, 'noise': {'noise_sigma': 16.13}}"
+classB_aug_0053.png,augmented,classA_gen_0236.png,"{'brightness': {'brightness_factor': 0.985}, 'noise': {'noise_sigma': 15.46}}"
+classB_aug_0054.png,augmented,classA_gen_0081.png,"{'flip': True, 'rotation': {'rotation_deg': -10.72}, 'brightness': {'brightness_factor': 0.915}}"
+classB_aug_0055.png,augmented,classA_gen_0242.png,{'brightness': {'brightness_factor': 1.226}}
+classB_aug_0056.png,augmented,classA_gen_0131.png,"{'rotation': {'rotation_deg': -3.6}, 'brightness': {'brightness_factor': 0.725}}"
+classB_aug_0057.png,augmented,classA_gen_0282.png,"{'flip': True, 'rotation': {'rotation_deg': -3.75}, 'brightness': {'brightness_factor': 0.825}, 'noise': {'noise_sigma': 14.73}}"
+classB_aug_0058.png,augmented,classA_gen_0068.png,"{'flip': True, 'rotation': {'rotation_deg': -4.29}}"
+classB_aug_0059.png,augmented,classA_gen_0015.png,"{'flip': True, 'rotation': {'rotation_deg': 8.33}, 'brightness': {'brightness_factor': 1.027}, 'noise': {'noise_sigma': 11.79}}"
+classB_aug_0060.png,augmented,classA_gen_0283.png,"{'flip': True, 'brightness': {'brightness_factor': 0.824}}"
+classB_aug_0061.png,augmented,classA_gen_0116.png,{'brightness': {'brightness_factor': 1.191}}
+classB_aug_0062.png,augmented,classA_gen_0182.png,"{'flip': True, 'rotation': {'rotation_deg': 9.08}, 'noise': {'noise_sigma': 12.24}}"
+classB_aug_0063.png,augmented,classA_gen_0209.png,"{'rotation': {'rotation_deg': 0.99}, 'brightness': {'brightness_factor': 0.787}, 'noise': {'noise_sigma': 10.03}}"
+classB_aug_0064.png,augmented,classA_gen_0192.png,"{'rotation': {'rotation_deg': -3.29}, 'brightness': {'brightness_factor': 0.983}, 'noise': {'noise_sigma': 17.41}}"
+classB_aug_0065.png,augmented,classA_gen_0156.png,"{'flip': True, 'rotation': {'rotation_deg': -14.85}, 'brightness': {'brightness_factor': 1.057}, 'noise': {'noise_sigma': 15.43}}"
+classB_aug_0066.png,augmented,classA_gen_0264.png,{'brightness': {'brightness_factor': 1.057}}
+classB_aug_0067.png,augmented,classA_gen_0262.png,{'rotation': {'rotation_deg': 5.66}}
+classB_aug_0068.png,augmented,classA_gen_0086.png,"{'flip': True, 'rotation': {'rotation_deg': 11.77}, 'brightness': {'brightness_factor': 1.19}, 'noise': {'noise_sigma': 13.29}}"
+classB_aug_0069.png,augmented,classA_gen_0246.png,"{'flip': True, 'rotation': {'rotation_deg': -3.93}, 'brightness': {'brightness_factor': 1.118}}"
+classB_aug_0070.png,augmented,classA_gen_0249.png,"{'rotation': {'rotation_deg': 1.55}, 'brightness': {'brightness_factor': 1.237}}"
+classB_aug_0071.png,augmented,classA_gen_0260.png,"{'flip': True, 'rotation': {'rotation_deg': 10.49}}"
+classB_aug_0072.png,augmented,classA_gen_0264.png,"{'flip': True, 'rotation': {'rotation_deg': -14.36}, 'brightness': {'brightness_factor': 0.781}, 'noise': {'noise_sigma': 11.98}}"
+classB_aug_0073.png,augmented,classA_gen_0198.png,"{'rotation': {'rotation_deg': -13.39}, 'noise': {'noise_sigma': 6.7}}"
+classB_aug_0074.png,augmented,classA_gen_0192.png,{'noise': {'noise_sigma': 8.61}}
+classB_aug_0075.png,augmented,classA_gen_0171.png,"{'flip': True, 'noise': {'noise_sigma': 17.1}}"
+classB_aug_0076.png,augmented,classA_gen_0245.png,{'rotation': {'rotation_deg': 9.99}}
+classB_aug_0077.png,augmented,classA_gen_0251.png,"{'flip': True, 'rotation': {'rotation_deg': 1.23}, 'brightness': {'brightness_factor': 0.796}, 'noise': {'noise_sigma': 5.45}}"
+classB_aug_0078.png,augmented,classA_gen_0073.png,"{'flip': True, 'rotation': {'rotation_deg': 1.98}, 'brightness': {'brightness_factor': 0.946}, 'noise': {'noise_sigma': 6.49}}"
+classB_aug_0079.png,augmented,classA_gen_0047.png,"{'flip': True, 'rotation': {'rotation_deg': -6.1}, 'noise': {'noise_sigma': 14.27}}"
+classB_aug_0080.png,augmented,classA_gen_0184.png,{'brightness': {'brightness_factor': 1.095}}
+classB_aug_0081.png,augmented,classA_gen_0029.png,"{'flip': True, 'brightness': {'brightness_factor': 0.72}}"
+classB_aug_0082.png,augmented,classA_gen_0207.png,"{'flip': True, 'rotation': {'rotation_deg': 11.18}, 'brightness': {'brightness_factor': 1.111}, 'noise': {'noise_sigma': 15.23}}"
+classB_aug_0083.png,augmented,classA_gen_0123.png,"{'brightness': {'brightness_factor': 0.865}, 'noise': {'noise_sigma': 8.57}}"
+classB_aug_0084.png,augmented,classA_gen_0004.png,"{'flip': True, 'rotation': {'rotation_deg': -12.67}, 'brightness': {'brightness_factor': 1.044}, 'noise': {'noise_sigma': 9.98}}"
+classB_aug_0085.png,augmented,classA_gen_0115.png,"{'flip': True, 'rotation': {'rotation_deg': -6.36}, 'noise': {'noise_sigma': 14.15}}"
+classB_aug_0086.png,augmented,classA_gen_0102.png,"{'flip': True, 'rotation': {'rotation_deg': 9.93}, 'brightness': {'brightness_factor': 0.772}, 'noise': {'noise_sigma': 14.9}}"
+classB_aug_0087.png,augmented,classA_gen_0181.png,"{'flip': True, 'rotation': {'rotation_deg': -2.04}, 'brightness': {'brightness_factor': 0.916}, 'noise': {'noise_sigma': 15.39}}"
+classB_aug_0088.png,augmented,classA_gen_0205.png,"{'flip': True, 'rotation': {'rotation_deg': -11.38}, 'brightness': {'brightness_factor': 0.793}}"
+classB_aug_0089.png,augmented,classA_gen_0124.png,"{'rotation': {'rotation_deg': -8.14}, 'brightness': {'brightness_factor': 1.109}}"
+classB_aug_0090.png,augmented,classA_gen_0199.png,"{'flip': True, 'rotation': {'rotation_deg': 0.07}, 'brightness': {'brightness_factor': 0.992}, 'noise': {'noise_sigma': 17.56}}"
+classB_aug_0091.png,augmented,classA_gen_0161.png,{'flip': True}
+classB_aug_0092.png,augmented,classA_gen_0241.png,"{'flip': True, 'brightness': {'brightness_factor': 1.291}, 'noise': {'noise_sigma': 11.43}}"
+classB_aug_0093.png,augmented,classA_gen_0294.png,{'noise': {'noise_sigma': 6.32}}
+classB_aug_0094.png,augmented,classA_gen_0047.png,"{'rotation': {'rotation_deg': -9.64}, 'brightness': {'brightness_factor': 0.808}, 'noise': {'noise_sigma': 11.58}}"
+classB_aug_0095.png,augmented,classA_gen_0186.png,{'brightness': {'brightness_factor': 1.272}}
+classB_aug_0096.png,augmented,classA_gen_0004.png,"{'flip': True, 'rotation': {'rotation_deg': -12.55}, 'brightness': {'brightness_factor': 0.98}, 'noise': {'noise_sigma': 13.87}}"
+classB_aug_0097.png,augmented,classA_gen_0000.png,"{'flip': True, 'rotation': {'rotation_deg': -8.19}, 'brightness': {'brightness_factor': 0.949}, 'noise': {'noise_sigma': 16.11}}"
+classB_aug_0098.png,augmented,classA_gen_0243.png,{'noise': {'noise_sigma': 13.67}}
+classB_aug_0099.png,augmented,classA_gen_0107.png,"{'flip': True, 'rotation': {'rotation_deg': 2.48}, 'brightness': {'brightness_factor': 1.122}, 'noise': {'noise_sigma': 6.09}}"
+classB_aug_0100.png,augmented,classA_gen_0172.png,"{'flip': True, 'rotation': {'rotation_deg': 13.36}, 'brightness': {'brightness_factor': 1.129}, 'noise': {'noise_sigma': 16.37}}"
+classB_aug_0101.png,augmented,classA_gen_0139.png,{'brightness': {'brightness_factor': 1.072}}
+classB_aug_0102.png,augmented,classA_gen_0069.png,"{'flip': True, 'rotation': {'rotation_deg': -2.36}, 'brightness': {'brightness_factor': 1.0}, 'noise': {'noise_sigma': 14.99}}"
+classB_aug_0103.png,augmented,classA_gen_0286.png,{'noise': {'noise_sigma': 15.74}}
+classB_aug_0104.png,augmented,classA_gen_0063.png,"{'flip': True, 'rotation': {'rotation_deg': -11.13}, 'brightness': {'brightness_factor': 0.853}, 'noise': {'noise_sigma': 17.39}}"
+classB_aug_0105.png,augmented,classA_gen_0040.png,"{'flip': True, 'brightness': {'brightness_factor': 0.911}, 'noise': {'noise_sigma': 14.72}}"
+classB_aug_0106.png,augmented,classA_gen_0210.png,{'noise': {'noise_sigma': 10.99}}
+classB_aug_0107.png,augmented,classA_gen_0003.png,"{'flip': True, 'rotation': {'rotation_deg': -7.4}, 'brightness': {'brightness_factor': 0.985}, 'noise': {'noise_sigma': 9.13}}"
+classB_aug_0108.png,augmented,classA_gen_0116.png,"{'flip': True, 'rotation': {'rotation_deg': 14.07}, 'brightness': {'brightness_factor': 1.013}, 'noise': {'noise_sigma': 9.01}}"
+classB_aug_0109.png,augmented,classA_gen_0044.png,"{'rotation': {'rotation_deg': 3.93}, 'noise': {'noise_sigma': 13.36}}"
+classB_aug_0110.png,augmented,classA_gen_0062.png,{'brightness': {'brightness_factor': 0.906}}
+classB_aug_0111.png,augmented,classA_gen_0171.png,"{'brightness': {'brightness_factor': 1.107}, 'noise': {'noise_sigma': 9.93}}"
+classB_aug_0112.png,augmented,classA_gen_0210.png,"{'flip': True, 'rotation': {'rotation_deg': 8.61}, 'brightness': {'brightness_factor': 1.181}, 'noise': {'noise_sigma': 9.72}}"
+classB_aug_0113.png,augmented,classA_gen_0173.png,"{'flip': True, 'rotation': {'rotation_deg': 0.58}}"
+classB_aug_0114.png,augmented,classA_gen_0277.png,"{'flip': True, 'rotation': {'rotation_deg': 2.94}, 'brightness': {'brightness_factor': 0.72}, 'noise': {'noise_sigma': 7.73}}"
+classB_aug_0115.png,augmented,classA_gen_0249.png,"{'flip': True, 'rotation': {'rotation_deg': -13.13}, 'brightness': {'brightness_factor': 0.846}}"
+classB_aug_0116.png,augmented,classA_gen_0114.png,{'noise': {'noise_sigma': 17.29}}
+classB_aug_0117.png,augmented,classA_gen_0146.png,"{'flip': True, 'rotation': {'rotation_deg': -10.1}, 'noise': {'noise_sigma': 8.04}}"
+classB_aug_0118.png,augmented,classA_gen_0285.png,"{'rotation': {'rotation_deg': 14.7}, 'brightness': {'brightness_factor': 0.891}, 'noise': {'noise_sigma': 12.41}}"
+classB_aug_0119.png,augmented,classA_gen_0239.png,{'brightness': {'brightness_factor': 0.832}}
+classB_aug_0120.png,augmented,classA_gen_0058.png,"{'brightness': {'brightness_factor': 1.125}, 'noise': {'noise_sigma': 9.49}}"
+classB_aug_0121.png,augmented,classA_gen_0107.png,"{'flip': True, 'brightness': {'brightness_factor': 0.824}, 'noise': {'noise_sigma': 14.78}}"
+classB_aug_0122.png,augmented,classA_gen_0211.png,"{'flip': True, 'rotation': {'rotation_deg': 0.93}, 'brightness': {'brightness_factor': 1.244}, 'noise': {'noise_sigma': 5.74}}"
+classB_aug_0123.png,augmented,classA_gen_0158.png,"{'flip': True, 'rotation': {'rotation_deg': -8.88}, 'brightness': {'brightness_factor': 1.07}, 'noise': {'noise_sigma': 5.62}}"
+classB_aug_0124.png,augmented,classA_gen_0184.png,"{'flip': True, 'rotation': {'rotation_deg': 8.02}, 'noise': {'noise_sigma': 16.79}}"
+classB_aug_0125.png,augmented,classA_gen_0122.png,{'rotation': {'rotation_deg': -10.4}}
+classB_aug_0126.png,augmented,classA_gen_0132.png,{'noise': {'noise_sigma': 12.16}}
+classB_aug_0127.png,augmented,classA_gen_0142.png,"{'brightness': {'brightness_factor': 1.148}, 'noise': {'noise_sigma': 6.85}}"
+classB_aug_0128.png,augmented,classA_gen_0173.png,"{'flip': True, 'rotation': {'rotation_deg': -13.68}}"
+classB_aug_0129.png,augmented,classA_gen_0161.png,"{'flip': True, 'rotation': {'rotation_deg': -5.42}, 'brightness': {'brightness_factor': 1.137}, 'noise': {'noise_sigma': 6.7}}"
+classB_aug_0130.png,augmented,classA_gen_0012.png,{'noise': {'noise_sigma': 15.76}}
+classB_aug_0131.png,augmented,classA_gen_0068.png,"{'flip': True, 'noise': {'noise_sigma': 16.55}}"
+classB_aug_0132.png,augmented,classA_gen_0220.png,"{'flip': True, 'rotation': {'rotation_deg': -6.84}}"
+classB_aug_0133.png,augmented,classA_gen_0196.png,{'rotation': {'rotation_deg': -6.25}}
+classB_aug_0134.png,augmented,classA_gen_0097.png,{'rotation': {'rotation_deg': 0.46}}
+classB_aug_0135.png,augmented,classA_gen_0007.png,"{'flip': True, 'noise': {'noise_sigma': 16.7}}"
+classB_aug_0136.png,augmented,classA_gen_0132.png,"{'flip': True, 'brightness': {'brightness_factor': 1.068}, 'noise': {'noise_sigma': 5.79}}"
+classB_aug_0137.png,augmented,classA_gen_0213.png,{'rotation': {'rotation_deg': 2.12}}
+classB_aug_0138.png,augmented,classA_gen_0266.png,{'brightness': {'brightness_factor': 0.991}}
+classB_aug_0139.png,augmented,classA_gen_0266.png,"{'flip': True, 'rotation': {'rotation_deg': 1.73}}"
+classB_aug_0140.png,augmented,classA_gen_0111.png,"{'brightness': {'brightness_factor': 0.821}, 'noise': {'noise_sigma': 12.99}}"
+classB_aug_0141.png,augmented,classA_gen_0224.png,"{'rotation': {'rotation_deg': 14.22}, 'brightness': {'brightness_factor': 1.028}, 'noise': {'noise_sigma': 9.85}}"
+classB_aug_0142.png,augmented,classA_gen_0102.png,"{'brightness': {'brightness_factor': 1.29}, 'noise': {'noise_sigma': 7.79}}"
+classB_aug_0143.png,augmented,classA_gen_0141.png,{'flip': True}
+classB_aug_0144.png,augmented,classA_gen_0167.png,"{'flip': True, 'rotation': {'rotation_deg': 3.35}, 'noise': {'noise_sigma': 6.19}}"
+classB_aug_0145.png,augmented,classA_gen_0149.png,{'brightness': {'brightness_factor': 1.127}}
+classB_aug_0146.png,augmented,classA_gen_0103.png,"{'flip': True, 'brightness': {'brightness_factor': 1.002}, 'noise': {'noise_sigma': 12.44}}"
+classB_aug_0147.png,augmented,classA_gen_0209.png,{'flip': True}
+classB_aug_0148.png,augmented,classA_gen_0237.png,"{'flip': True, 'brightness': {'brightness_factor': 1.077}, 'noise': {'noise_sigma': 13.21}}"
+classB_aug_0149.png,augmented,classA_gen_0146.png,{'flip': True}
+classB_aug_0150.png,augmented,classA_gen_0004.png,"{'flip': True, 'rotation': {'rotation_deg': -5.49}, 'brightness': {'brightness_factor': 1.029}}"
+classB_aug_0151.png,augmented,classA_gen_0147.png,{'brightness': {'brightness_factor': 1.21}}
+classB_aug_0152.png,augmented,classA_gen_0264.png,"{'rotation': {'rotation_deg': -13.32}, 'noise': {'noise_sigma': 16.9}}"
+classB_aug_0153.png,augmented,classA_gen_0198.png,"{'flip': True, 'rotation': {'rotation_deg': 13.52}, 'brightness': {'brightness_factor': 1.246}, 'noise': {'noise_sigma': 12.41}}"
+classB_aug_0154.png,augmented,classA_gen_0272.png,"{'flip': True, 'rotation': {'rotation_deg': -3.77}, 'brightness': {'brightness_factor': 1.012}, 'noise': {'noise_sigma': 12.61}}"
+classB_aug_0155.png,augmented,classA_gen_0118.png,"{'flip': True, 'rotation': {'rotation_deg': -5.75}, 'brightness': {'brightness_factor': 1.195}, 'noise': {'noise_sigma': 9.78}}"
+classB_aug_0156.png,augmented,classA_gen_0065.png,"{'flip': True, 'rotation': {'rotation_deg': 0.82}, 'brightness': {'brightness_factor': 1.0}, 'noise': {'noise_sigma': 17.62}}"
+classB_aug_0157.png,augmented,classA_gen_0137.png,"{'flip': True, 'rotation': {'rotation_deg': 6.28}, 'brightness': {'brightness_factor': 1.212}, 'noise': {'noise_sigma': 5.74}}"
+classB_aug_0158.png,augmented,classA_gen_0182.png,"{'flip': True, 'brightness': {'brightness_factor': 0.833}}"
+classB_aug_0159.png,augmented,classA_gen_0154.png,"{'rotation': {'rotation_deg': 14.49}, 'brightness': {'brightness_factor': 1.027}}"
+classB_aug_0160.png,augmented,classA_gen_0092.png,"{'rotation': {'rotation_deg': 13.31}, 'noise': {'noise_sigma': 17.96}}"
+classB_aug_0161.png,augmented,classA_gen_0124.png,"{'rotation': {'rotation_deg': -7.56}, 'brightness': {'brightness_factor': 1.293}}"
+classB_aug_0162.png,augmented,classA_gen_0153.png,{'noise': {'noise_sigma': 7.46}}
+classB_aug_0163.png,augmented,classA_gen_0102.png,{'noise': {'noise_sigma': 16.14}}
+classB_aug_0164.png,augmented,classA_gen_0085.png,"{'flip': True, 'rotation': {'rotation_deg': -11.91}, 'brightness': {'brightness_factor': 1.213}, 'noise': {'noise_sigma': 6.97}}"
+classB_aug_0165.png,augmented,classA_gen_0272.png,{'flip': True}
+classB_aug_0166.png,augmented,classA_gen_0005.png,"{'brightness': {'brightness_factor': 1.104}, 'noise': {'noise_sigma': 11.29}}"
+classB_aug_0167.png,augmented,classA_gen_0211.png,"{'flip': True, 'brightness': {'brightness_factor': 1.236}, 'noise': {'noise_sigma': 8.49}}"
+classB_aug_0168.png,augmented,classA_gen_0080.png,"{'flip': True, 'brightness': {'brightness_factor': 1.157}}"
+classB_aug_0169.png,augmented,classA_gen_0027.png,{'noise': {'noise_sigma': 16.11}}
+classB_aug_0170.png,augmented,classA_gen_0127.png,"{'flip': True, 'rotation': {'rotation_deg': 2.95}, 'brightness': {'brightness_factor': 0.911}, 'noise': {'noise_sigma': 5.57}}"
+classB_aug_0171.png,augmented,classA_gen_0183.png,"{'rotation': {'rotation_deg': -10.99}, 'brightness': {'brightness_factor': 0.988}, 'noise': {'noise_sigma': 5.2}}"
+classB_aug_0172.png,augmented,classA_gen_0102.png,"{'flip': True, 'rotation': {'rotation_deg': -10.82}, 'brightness': {'brightness_factor': 1.191}, 'noise': {'noise_sigma': 8.1}}"
+classB_aug_0173.png,augmented,classA_gen_0169.png,"{'rotation': {'rotation_deg': 5.87}, 'brightness': {'brightness_factor': 1.001}, 'noise': {'noise_sigma': 12.08}}"
+classB_aug_0174.png,augmented,classA_gen_0289.png,"{'brightness': {'brightness_factor': 0.83}, 'noise': {'noise_sigma': 13.73}}"
+classB_aug_0175.png,augmented,classA_gen_0263.png,"{'rotation': {'rotation_deg': 0.52}, 'brightness': {'brightness_factor': 1.24}}"
+classB_aug_0176.png,augmented,classA_gen_0259.png,"{'flip': True, 'rotation': {'rotation_deg': -1.31}, 'brightness': {'brightness_factor': 1.09}, 'noise': {'noise_sigma': 14.45}}"
+classB_aug_0177.png,augmented,classA_gen_0026.png,"{'rotation': {'rotation_deg': 5.74}, 'brightness': {'brightness_factor': 0.711}}"
+classB_aug_0178.png,augmented,classA_gen_0052.png,"{'flip': True, 'rotation': {'rotation_deg': 3.54}, 'noise': {'noise_sigma': 13.42}}"
+classB_aug_0179.png,augmented,classA_gen_0184.png,"{'flip': True, 'rotation': {'rotation_deg': -14.38}, 'noise': {'noise_sigma': 17.74}}"
+classB_aug_0180.png,augmented,classA_gen_0085.png,"{'rotation': {'rotation_deg': 7.15}, 'brightness': {'brightness_factor': 1.215}, 'noise': {'noise_sigma': 9.26}}"
+classB_aug_0181.png,augmented,classA_gen_0044.png,"{'flip': True, 'rotation': {'rotation_deg': -14.57}, 'brightness': {'brightness_factor': 1.019}, 'noise': {'noise_sigma': 7.22}}"
+classB_aug_0182.png,augmented,classA_gen_0180.png,"{'flip': True, 'noise': {'noise_sigma': 12.45}}"
+classB_aug_0183.png,augmented,classA_gen_0163.png,"{'brightness': {'brightness_factor': 1.095}, 'noise': {'noise_sigma': 16.76}}"
+classB_aug_0184.png,augmented,classA_gen_0258.png,"{'flip': True, 'rotation': {'rotation_deg': 11.92}, 'brightness': {'brightness_factor': 0.719}, 'noise': {'noise_sigma': 13.46}}"
+classB_aug_0185.png,augmented,classA_gen_0069.png,{'noise': {'noise_sigma': 13.62}}
+classB_aug_0186.png,augmented,classA_gen_0158.png,"{'flip': True, 'rotation': {'rotation_deg': -4.83}, 'brightness': {'brightness_factor': 0.783}}"
+classB_aug_0187.png,augmented,classA_gen_0140.png,"{'flip': True, 'rotation': {'rotation_deg': 11.87}, 'brightness': {'brightness_factor': 0.747}, 'noise': {'noise_sigma': 17.33}}"
+classB_aug_0188.png,augmented,classA_gen_0081.png,{'rotation': {'rotation_deg': 1.77}}
+classB_aug_0189.png,augmented,classA_gen_0207.png,"{'flip': True, 'rotation': {'rotation_deg': 7.99}, 'brightness': {'brightness_factor': 1.112}, 'noise': {'noise_sigma': 15.33}}"
+classB_aug_0190.png,augmented,classA_gen_0057.png,{'brightness': {'brightness_factor': 1.148}}
+classB_aug_0191.png,augmented,classA_gen_0246.png,"{'flip': True, 'rotation': {'rotation_deg': -7.13}, 'brightness': {'brightness_factor': 1.171}}"
+classB_aug_0192.png,augmented,classA_gen_0182.png,{'flip': True}
+classB_aug_0193.png,augmented,classA_gen_0020.png,{'brightness': {'brightness_factor': 1.233}}
+classB_aug_0194.png,augmented,classA_gen_0208.png,"{'flip': True, 'rotation': {'rotation_deg': -12.45}, 'brightness': {'brightness_factor': 0.935}, 'noise': {'noise_sigma': 11.59}}"
+classB_aug_0195.png,augmented,classA_gen_0296.png,"{'flip': True, 'noise': {'noise_sigma': 16.19}}"
+classB_aug_0196.png,augmented,classA_gen_0211.png,{'flip': True}
+classB_aug_0197.png,augmented,classA_gen_0204.png,"{'rotation': {'rotation_deg': -2.86}, 'brightness': {'brightness_factor': 1.287}}"
+classB_aug_0198.png,augmented,classA_gen_0279.png,{'noise': {'noise_sigma': 13.31}}
+classB_aug_0199.png,augmented,classA_gen_0277.png,"{'rotation': {'rotation_deg': -8.78}, 'brightness': {'brightness_factor': 1.273}}"

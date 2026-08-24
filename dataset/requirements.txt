@@ -1,0 +1,24 @@
+diffusers>=0.24 
+transformers 
+accelerate 
+torch 
+torchvision
+insightface 
+onnxruntime-gpu 
+opencv-python 
+pillow 
+numpy
+peft
+
+# python3 part1_generative_variations.py --seed ex_images/speed_test.jpg --out classA_gen --n 520 --label classA
+# python3 part2_conventional_augmentation.py --src classA_gen --dst dataset/classA --label classA --target 500
+
+# python3 part1_generative_variations.py --seed target_face.jpg --out classB_gen --n 520 --label classB
+# python3 part2_conventional_augmentation.py --src classB_gen --dst dataset/classB --label classB --target 500
+
+# pip install diffusers>=0.24 transformers accelerate torch torchvision insightface onnxruntime opencv-python pillow numpy huggingface_hub
+# pip install git+https://github.com/tencent-ailab/IP-Adapter.git
+
+# python tilt.py --in_dir classA_gen2 --out_dir classA_angled --yaws -45 -30 -15 15 30 45 --pitches 0 -10 10
+
+python part2_augment_and_split.py --classA_dirs classA_gen2  --classB_dirs classB_gen2 --out_dir dataset --target 500 --val_frac 0.1 --test_frac 0.1
