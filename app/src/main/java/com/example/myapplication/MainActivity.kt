@@ -170,6 +170,8 @@ data class AuthStatsData(
     val probClassA: Float,
     val probClassB: Float,
     val probUnknown: Float,
+    val similarityA: Float,
+    val similarityB: Float,
     val latencyMs: Long,
     val timestamp: String,
     val framesAnalyzed: Int
@@ -270,6 +272,8 @@ fun FaceAuthScreen() {
                 probClassA = probA,
                 probClassB = probB,
                 probUnknown = probUnknown,
+                similarityA = result.similarityA,
+                similarityB = result.similarityB,
                 latencyMs = result.inferenceTimeMs,
                 timestamp = ts,
                 framesAnalyzed = 1
@@ -289,6 +293,8 @@ fun FaceAuthScreen() {
                 probClassA = probA,
                 probClassB = probB,
                 probUnknown = probUnknown,
+                similarityA = result.similarityA,
+                similarityB = result.similarityB,
                 latencyMs = result.inferenceTimeMs,
                 timestamp = ts,
                 framesAnalyzed = 1
@@ -330,6 +336,8 @@ fun FaceAuthScreen() {
                 probClassA = probA,
                 probClassB = probB,
                 probUnknown = probUnknown,
+                similarityA = result.similarityA,
+                similarityB = result.similarityB,
                 latencyMs = result.inferenceTimeMs,
                 timestamp = ts,
                 framesAnalyzed = 1
@@ -753,7 +761,7 @@ fun FaceAuthScreen() {
                 accentColor = Color(0xFF69F0AE),
                 icon = Icons.Filled.CheckCircle,
                 title = "AUTHENTICATED",
-                subtitle = "Class A Face Matched",
+                subtitle = "Class A Face Verified",
                 stats = lastStats,
                 onRetry = { resetScan() }
             )
@@ -765,7 +773,7 @@ fun FaceAuthScreen() {
                 accentColor = Color(0xFFFF5252),
                 icon = Icons.Filled.Warning,
                 title = "⚠️ TARGET DETECTED",
-                subtitle = "Class B Matched – Action Triggered",
+                subtitle = "Class B Verified – Action Triggered",
                 stats = lastStats,
                 onRetry = { resetScan() }
             )
@@ -861,7 +869,7 @@ fun ResultScreen(
                 ) {
                     Column(modifier = Modifier.padding(18.dp)) {
                         Text(
-                            text = "VALIDATION METRICS",
+                            text = "DUAL VERIFICATION METRICS",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
                             color = accentColor,
@@ -886,8 +894,20 @@ fun ResultScreen(
                             value = "${"%.2f".format(stats.probClassB * 100)}%"
                         )
                         StatRow(
-                            label = "Unknown Face Probability",
+                            label = "Unknown Probability",
                             value = "${"%.2f".format(stats.probUnknown * 100)}%"
+                        )
+                        HorizontalDivider(
+                            modifier = Modifier.padding(vertical = 8.dp),
+                            color = Color.White.copy(alpha = 0.1f)
+                        )
+                        StatRow(
+                            label = "Class A Template Match",
+                            value = "${"%.3f".format(stats.similarityA)} (req >= 0.70)"
+                        )
+                        StatRow(
+                            label = "Class B Template Match",
+                            value = "${"%.3f".format(stats.similarityB)} (req >= 0.70)"
                         )
                         HorizontalDivider(
                             modifier = Modifier.padding(vertical = 8.dp),
