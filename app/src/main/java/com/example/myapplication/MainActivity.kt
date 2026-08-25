@@ -23,19 +23,14 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-
-import androidx.compose.foundation.text.KeyboardOptions
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 
 import androidx.compose.runtime.Composable
@@ -52,8 +47,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLifecycleOwner
-import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
@@ -73,57 +66,32 @@ import java.util.concurrent.Executors
 
 class MainActivity : ComponentActivity() {
 
-    private var hasCameraPermission =
-        mutableStateOf(false)
+    private var hasCameraPermission = mutableStateOf(false)
 
     private val cameraPermissionLauncher =
-        registerForActivityResult(
-            ActivityResultContracts.RequestPermission()
-        ) { granted ->
-
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
             hasCameraPermission.value = granted
         }
 
-    override fun onCreate(
-        savedInstanceState: Bundle?
-    ) {
-
+    override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        if (
-            ContextCompat.checkSelfPermission(
-                this,
-                Manifest.permission.CAMERA
-            ) == PackageManager.PERMISSION_GRANTED
+        if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA)
+            == PackageManager.PERMISSION_GRANTED
         ) {
-
             hasCameraPermission.value = true
-
         } else {
-
-            cameraPermissionLauncher.launch(
-                Manifest.permission.CAMERA
-            )
+            cameraPermissionLauncher.launch(Manifest.permission.CAMERA)
         }
 
         setContent {
-
             val granted by hasCameraPermission
 
-            Box(
-                modifier = Modifier.fillMaxSize(),
-                contentAlignment = Alignment.Center
-            ) {
-
+            Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                 if (granted) {
-
                     FaceAuthScreen()
-
                 } else {
-
-                    Text(
-                        text = "Requesting camera permission..."
-                    )
+                    Text(text = "Requesting camera permission...")
                 }
             }
         }
@@ -131,25 +99,11 @@ class MainActivity : ComponentActivity() {
 }
 
 
-fun logEvent(
-    context: Context,
-    message: String
-) {
-
+fun logEvent(context: Context, message: String) {
     try {
-
-        val logFile =
-            File(
-                context.filesDir,
-                "auth_log.txt"
-            )
-
-        logFile.appendText(
-            message + "\n"
-        )
-
+        val logFile = File(context.filesDir, "auth_log.txt")
+        logFile.appendText(message + "\n")
     } catch (e: Exception) {
-
         // Ignore logging errors
     }
 }
@@ -167,1103 +121,319 @@ data class FaceBoxFraction(
 @Composable
 fun FaceAuthScreen() {
 
-    val context =
-        LocalContext.current
+    val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
 
-    val lifecycleOwner =
-        LocalLifecycleOwner.current
+    var statusText by remember { mutableStateOf("Scanning...") }
 
+    // ---------------------------------------------------------
+    // RESULT SCREEN STATE  (exactly one of these is true at a time)
+    // ---------------------------------------------------------
+    var showSuccessScreen by remember { mutableStateOf(false) }        // class A, green
+    var showAlertScreen by remember { mutableStateOf(false) }          // class B, yellow
+    var showNotRecognizedScreen by remember { mutableStateOf(false) }  // else, red
 
-    var statusText by remember {
-        mutableStateOf("Scanning...")
-    }
+    var successDetails by remember { mutableStateOf("") }
 
-    var showSuccessScreen by remember {
-        mutableStateOf(false)
-    }
-
-    var showLoginScreen by remember {
-        mutableStateOf(false)
-    }
-
-    var showRejectedScreen by remember {
-        mutableStateOf(false)
-    }
-
-    var loginSuccessful by remember {
-        mutableStateOf(false)
-    }
-
-    var username by remember {
-        mutableStateOf("")
-    }
-
-    var password by remember {
-        mutableStateOf("")
-    }
-
-    var loginError by remember {
-        mutableStateOf("")
-    }
-
-    var successDetails by remember {
-        mutableStateOf("")
-    }
-
-    var faceBox by remember {
-        mutableStateOf<FaceBoxFraction?>(null)
-    }
-
+    var faceBox by remember { mutableStateOf<FaceBoxFraction?>(null) }
 
     // ---------------------------------------------------------
     // STABILIZATION
     // ---------------------------------------------------------
-
-    var pendingResult by remember {
-        mutableStateOf<String?>(null)
-    }
-
-    var pendingCount by remember {
-        mutableStateOf(0)
-    }
-
+    var pendingResult by remember { mutableStateOf<String?>(null) }
+    var pendingCount by remember { mutableStateOf(0) }
     val requiredStableFrames = 5
 
+    fun resetScan() {
+        showSuccessScreen = false
+        showAlertScreen = false
+        showNotRecognizedScreen = false
+        statusText = "Scanning..."
+        pendingResult = null
+        pendingCount = 0
+        faceBox = null
+    }
 
     // ---------------------------------------------------------
-    // FACE EMBEDDER
+    // FACE CLASSIFIER (TFLite)
     // ---------------------------------------------------------
-
-    val faceEmbedder =
-        remember {
-            FaceEmbedder()
-        }
-
-
-    // ---------------------------------------------------------
-    // REFERENCE FACE A
-    // ---------------------------------------------------------
-
-    val classAEmbedding =
-        remember {
-
-            val bmp =
-                loadBitmapFromAssets(
-                    context,
-                    "faces/classA.jpg"
-                )
-
-            faceEmbedder.getEmbedding(bmp)
-        }
-
-
-    // ---------------------------------------------------------
-    // REFERENCE FACE B
-    // ---------------------------------------------------------
-
-    val classBEmbedding =
-        remember {
-
-            val bmp =
-                loadBitmapFromAssets(
-                    context,
-                    "faces/classB.jpg"
-                )
-
-            faceEmbedder.getEmbedding(bmp)
-        }
-
+    val faceClassifier = remember { FaceClassifier(context) }
 
     // ---------------------------------------------------------
     // AUTHENTICATION THRESHOLD
     // ---------------------------------------------------------
-
-    val threshold = 0.35f
-
+    val confidenceThreshold = 0.7f
 
     // ---------------------------------------------------------
     // CENTER REGION
-    //
-    // X: 20% - 85%
-    // Y: 20% - 80%
     // ---------------------------------------------------------
-
     val centerMinX = 0.20f
     val centerMaxX = 0.85f
-
     val centerMinY = 0.20f
     val centerMaxY = 0.80f
 
 
     // =========================================================
-    // REJECTED SCREEN
+    // ALERT SCREEN (class B)
     // =========================================================
-
-    if (showRejectedScreen) {
-
-        Box(
-            modifier =
-                Modifier
-                    .fillMaxSize()
-                    .background(
-                        Color(0xFFB71C1C)
-                    ),
-            contentAlignment =
-                Alignment.Center
-        ) {
-
-            Column(
-                horizontalAlignment =
-                    Alignment.CenterHorizontally
-            ) {
-
-                Text(
-                    text =
-                        "Face Not Recognized",
-                    color =
-                        Color.White,
-                    fontSize =
-                        24.sp
-                )
-
-                Text(
-                    text =
-                        statusText,
-                    color =
-                        Color.White,
-                    fontSize =
-                        14.sp,
-                    modifier =
-                        Modifier.padding(
-                            top = 8.dp
-                        )
-                )
-            }
-        }
-
-
-        // =========================================================
-        // LOGIN SCREEN
-        // =========================================================
-
-    } else if (showLoginScreen) {
+    if (showAlertScreen) {
 
         Box(
-            modifier =
-                Modifier
-                    .fillMaxSize()
-                    .background(
-                        Color.White
-                    )
-                    .padding(24.dp),
-            contentAlignment =
-                Alignment.Center
+            modifier = Modifier.fillMaxSize().background(Color(0xFFFF9800)),
+            contentAlignment = Alignment.Center
         ) {
-
-            Column(
-                modifier =
-                    Modifier.fillMaxWidth(),
-                horizontalAlignment =
-                    Alignment.CenterHorizontally
-            ) {
-
-                Text(
-                    text =
-                        "Face Authentication Successful",
-                    fontSize =
-                        22.sp
-                )
-
-                Spacer(
-                    modifier =
-                        Modifier.height(10.dp)
-                )
-
-                Text(
-                    text =
-                        "Please login to continue",
-                    fontSize =
-                        16.sp
-                )
-
-                Spacer(
-                    modifier =
-                        Modifier.height(24.dp)
-                )
-
-
-                // -------------------------------------------------
-                // USERNAME
-                // -------------------------------------------------
-
-                OutlinedTextField(
-                    value =
-                        username,
-
-                    onValueChange = {
-                        username = it
-                        loginError = ""
-                    },
-
-                    label = {
-                        Text(
-                            "Username"
-                        )
-                    },
-
-                    singleLine = true,
-
-                    modifier =
-                        Modifier.fillMaxWidth()
-                )
-
-
-                Spacer(
-                    modifier =
-                        Modifier.height(12.dp)
-                )
-
-
-                // -------------------------------------------------
-                // PASSWORD
-                // -------------------------------------------------
-
-                OutlinedTextField(
-                    value =
-                        password,
-
-                    onValueChange = {
-                        password = it
-                        loginError = ""
-                    },
-
-                    label = {
-                        Text(
-                            "Password"
-                        )
-                    },
-
-                    singleLine = true,
-
-                    visualTransformation =
-                        PasswordVisualTransformation(),
-
-                    keyboardOptions =
-                        KeyboardOptions(
-                            keyboardType =
-                                KeyboardType.Password
-                        ),
-
-                    modifier =
-                        Modifier.fillMaxWidth()
-                )
-
-
-                Spacer(
-                    modifier =
-                        Modifier.height(20.dp)
-                )
-
-
-                // -------------------------------------------------
-                // LOGIN BUTTON
-                // -------------------------------------------------
-
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("Class B Detected", color = Color.White, fontSize = 24.sp)
+                Text(statusText, color = Color.White, fontSize = 14.sp, modifier = Modifier.padding(top = 8.dp))
                 Button(
-                    onClick = {
-
-                        if (
-                            username == "admin" &&
-                            password == "1234"
-                        ) {
-
-                            loginError = ""
-
-                            logEvent(
-                                context,
-                                "LOGIN_SUCCESS | user=$username"
-                            )
-
-                            showLoginScreen = false
-
-                            loginSuccessful = true
-
-                        } else {
-
-                            loginError =
-                                "Invalid username or password"
-
-                            logEvent(
-                                context,
-                                "LOGIN_FAILED | user=$username"
-                            )
-                        }
-                    },
-
-                    modifier =
-                        Modifier.fillMaxWidth()
+                    onClick = { resetScan() },
+                    modifier = Modifier.padding(top = 24.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color(0xFFFF9800))
                 ) {
-
-                    Text(
-                        text = "LOGIN"
-                    )
-                }
-
-
-                // -------------------------------------------------
-                // LOGIN ERROR
-                // -------------------------------------------------
-
-                if (
-                    loginError.isNotEmpty()
-                ) {
-
-                    Spacer(
-                        modifier =
-                            Modifier.height(12.dp)
-                    )
-
-                    Text(
-                        text =
-                            loginError,
-                        color =
-                            Color.Red,
-                        fontSize =
-                            14.sp
-                    )
+                    Text("Retry")
                 }
             }
         }
 
-
         // =========================================================
-        // LOGIN SUCCESS SCREEN
+        // NOT RECOGNIZED SCREEN
         // =========================================================
-
-    } else if (loginSuccessful) {
+    } else if (showNotRecognizedScreen) {
 
         Box(
-            modifier =
-                Modifier
-                    .fillMaxSize()
-                    .background(
-                        Color(0xFF1B5E20)
-                    ),
-            contentAlignment =
-                Alignment.Center
+            modifier = Modifier.fillMaxSize().background(Color(0xFFB71C1C)),
+            contentAlignment = Alignment.Center
         ) {
-
-            Column(
-                horizontalAlignment =
-                    Alignment.CenterHorizontally
-            ) {
-
-                Icon(
-                    imageVector =
-                        Icons.Filled.CheckCircle,
-
-                    contentDescription =
-                        "Login Success",
-
-                    tint =
-                        Color.White,
-
-                    modifier =
-                        Modifier.padding(
-                            bottom = 16.dp
-                        )
-                )
-
-                Text(
-                    text =
-                        "Login Successful",
-
-                    color =
-                        Color.White,
-
-                    fontSize =
-                        26.sp
-                )
-
-                Spacer(
-                    modifier =
-                        Modifier.height(10.dp)
-                )
-
-                Text(
-                    text =
-                        "Welcome $username",
-
-                    color =
-                        Color.White,
-
-                    fontSize =
-                        18.sp
-                )
-
-                Spacer(
-                    modifier =
-                        Modifier.height(8.dp)
-                )
-
-                Text(
-                    text =
-                        successDetails,
-
-                    color =
-                        Color.White,
-
-                    fontSize =
-                        14.sp
-                )
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("Face Not Recognized", color = Color.White, fontSize = 24.sp)
+                Text(statusText, color = Color.White, fontSize = 14.sp, modifier = Modifier.padding(top = 8.dp))
+                Button(
+                    onClick = { resetScan() },
+                    modifier = Modifier.padding(top = 24.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color(0xFFB71C1C))
+                ) {
+                    Text("Retry")
+                }
             }
         }
 
-
         // =========================================================
-        // OLD SUCCESS SCREEN
+        // SUCCESS SCREEN (class A)
         // =========================================================
-
     } else if (showSuccessScreen) {
 
         Box(
-            modifier =
-                Modifier
-                    .fillMaxSize()
-                    .background(
-                        Color(0xFF1B5E20)
-                    ),
-            contentAlignment =
-                Alignment.Center
+            modifier = Modifier.fillMaxSize().background(Color(0xFF1B5E20)),
+            contentAlignment = Alignment.Center
         ) {
-
-            Column(
-                horizontalAlignment =
-                    Alignment.CenterHorizontally
-            ) {
-
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Icon(
-                    imageVector =
-                        Icons.Filled.CheckCircle,
-
-                    contentDescription =
-                        "Success",
-
-                    tint =
-                        Color.White,
-
-                    modifier =
-                        Modifier.padding(
-                            bottom = 16.dp
-                        )
+                    imageVector = Icons.Filled.CheckCircle,
+                    contentDescription = "Success",
+                    tint = Color.White,
+                    modifier = Modifier.padding(bottom = 16.dp)
                 )
-
+                Text(text = "Authentication Successful", color = Color.White, fontSize = 24.sp)
                 Text(
-                    text =
-                        "Authentication Successful",
-
-                    color =
-                        Color.White,
-
-                    fontSize =
-                        24.sp
+                    text = successDetails,
+                    color = Color.White,
+                    fontSize = 14.sp,
+                    modifier = Modifier.padding(top = 8.dp)
                 )
-
-                Text(
-                    text =
-                        successDetails,
-
-                    color =
-                        Color.White,
-
-                    fontSize =
-                        14.sp,
-
-                    modifier =
-                        Modifier.padding(
-                            top = 8.dp
-                        )
-                )
+                Button(
+                    onClick = { resetScan() },
+                    modifier = Modifier.padding(top = 24.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Color(0xFF1B5E20))
+                ) {
+                    Text("Retry")
+                }
             }
         }
-
 
         // =========================================================
         // CAMERA SCREEN
         // =========================================================
-
     } else {
 
-        Box(
-            modifier =
-                Modifier.fillMaxSize()
-        ) {
+        Box(modifier = Modifier.fillMaxSize()) {
 
             AndroidView(
-                modifier =
-                    Modifier.fillMaxSize(),
-
+                modifier = Modifier.fillMaxSize(),
                 factory = { ctx ->
 
-                    val previewView =
-                        PreviewView(ctx)
-
-                    val cameraProviderFuture =
-                        ProcessCameraProvider.getInstance(
-                            ctx
-                        )
-
+                    val previewView = PreviewView(ctx)
+                    val cameraProviderFuture = ProcessCameraProvider.getInstance(ctx)
 
                     cameraProviderFuture.addListener({
 
-                        val cameraProvider =
-                            cameraProviderFuture.get()
+                        val cameraProvider = cameraProviderFuture.get()
 
+                        val preview = Preview.Builder().build().also {
+                            it.setSurfaceProvider(previewView.surfaceProvider)
+                        }
 
-                        // -------------------------------------------------
-                        // CAMERA PREVIEW
-                        // -------------------------------------------------
+                        val faceDetectorOptions = FaceDetectorOptions.Builder()
+                            .setPerformanceMode(FaceDetectorOptions.PERFORMANCE_MODE_FAST)
+                            .build()
 
-                        val preview =
-                            Preview.Builder()
-                                .build()
-                                .also {
+                        val faceDetector = FaceDetection.getClient(faceDetectorOptions)
 
-                                    it.setSurfaceProvider(
-                                        previewView.surfaceProvider
-                                    )
-                                }
+                        val analysisExecutor = Executors.newSingleThreadExecutor()
 
+                        val imageAnalysis = ImageAnalysis.Builder()
+                            .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
+                            .build()
 
-                        // -------------------------------------------------
-                        // FACE DETECTOR
-                        // -------------------------------------------------
+                        imageAnalysis.setAnalyzer(analysisExecutor) { imageProxy: ImageProxy ->
 
-                        val faceDetectorOptions =
-                            FaceDetectorOptions.Builder()
-                                .setPerformanceMode(
-                                    FaceDetectorOptions
-                                        .PERFORMANCE_MODE_FAST
-                                )
-                                .build()
-
-
-                        val faceDetector =
-                            FaceDetection.getClient(
-                                faceDetectorOptions
-                            )
-
-
-                        // -------------------------------------------------
-                        // ANALYSIS EXECUTOR
-                        // -------------------------------------------------
-
-                        val analysisExecutor =
-                            Executors
-                                .newSingleThreadExecutor()
-
-
-                        // -------------------------------------------------
-                        // IMAGE ANALYSIS
-                        // -------------------------------------------------
-
-                        val imageAnalysis =
-                            ImageAnalysis.Builder()
-                                .setBackpressureStrategy(
-                                    ImageAnalysis
-                                        .STRATEGY_KEEP_ONLY_LATEST
-                                )
-                                .build()
-
-
-                        imageAnalysis.setAnalyzer(
-                            analysisExecutor
-                        ) { imageProxy: ImageProxy ->
-
-                            val mediaImage =
-                                imageProxy.image
-
+                            val mediaImage = imageProxy.image
 
                             if (mediaImage != null) {
 
-                                val rotation =
-                                    imageProxy
-                                        .imageInfo
-                                        .rotationDegrees
-
-
-                                // -------------------------------------------------
-                                // IMAGE DIMENSIONS
-                                // -------------------------------------------------
+                                val rotation = imageProxy.imageInfo.rotationDegrees
 
                                 val imgWidth: Int
                                 val imgHeight: Int
 
-
-                                if (
-                                    rotation == 90 ||
-                                    rotation == 270
-                                ) {
-
-                                    imgWidth =
-                                        imageProxy.height
-
-                                    imgHeight =
-                                        imageProxy.width
-
+                                if (rotation == 90 || rotation == 270) {
+                                    imgWidth = imageProxy.height
+                                    imgHeight = imageProxy.width
                                 } else {
-
-                                    imgWidth =
-                                        imageProxy.width
-
-                                    imgHeight =
-                                        imageProxy.height
+                                    imgWidth = imageProxy.width
+                                    imgHeight = imageProxy.height
                                 }
 
+                                val inputImage = InputImage.fromMediaImage(mediaImage, rotation)
 
-                                val inputImage =
-                                    InputImage.fromMediaImage(
-                                        mediaImage,
-                                        rotation
-                                    )
-
-
-                                faceDetector
-                                    .process(inputImage)
-
+                                faceDetector.process(inputImage)
                                     .addOnSuccessListener { faces ->
-
-                                        // -------------------------------------------------
-                                        // FACE FOUND
-                                        // -------------------------------------------------
 
                                         if (faces.isNotEmpty()) {
 
                                             try {
+                                                val face = faces[0]
+                                                val box = face.boundingBox
 
-                                                val face =
-                                                    faces[0]
+                                                faceBox = FaceBoxFraction(
+                                                    left = box.left.toFloat().coerceIn(0f, imgWidth.toFloat()) / imgWidth,
+                                                    top = box.top.toFloat().coerceIn(0f, imgHeight.toFloat()) / imgHeight,
+                                                    right = box.right.toFloat().coerceIn(0f, imgWidth.toFloat()) / imgWidth,
+                                                    bottom = box.bottom.toFloat().coerceIn(0f, imgHeight.toFloat()) / imgHeight
+                                                )
 
-                                                val box =
-                                                    face.boundingBox
-
-
-                                                // -------------------------------------------------
-                                                // FACE BOX
-                                                // -------------------------------------------------
-
-                                                faceBox =
-                                                    FaceBoxFraction(
-
-                                                        left =
-                                                            box.left
-                                                                .toFloat()
-                                                                .coerceIn(
-                                                                    0f,
-                                                                    imgWidth.toFloat()
-                                                                ) /
-                                                                    imgWidth,
-
-                                                        top =
-                                                            box.top
-                                                                .toFloat()
-                                                                .coerceIn(
-                                                                    0f,
-                                                                    imgHeight.toFloat()
-                                                                ) /
-                                                                    imgHeight,
-
-                                                        right =
-                                                            box.right
-                                                                .toFloat()
-                                                                .coerceIn(
-                                                                    0f,
-                                                                    imgWidth.toFloat()
-                                                                ) /
-                                                                    imgWidth,
-
-                                                        bottom =
-                                                            box.bottom
-                                                                .toFloat()
-                                                                .coerceIn(
-                                                                    0f,
-                                                                    imgHeight.toFloat()
-                                                                ) /
-                                                                    imgHeight
-                                                    )
-
-
-                                                // -------------------------------------------------
-                                                // FACE CENTER
-                                                // -------------------------------------------------
-
-                                                val faceCenterX =
-                                                    (
-                                                            box.left +
-                                                                    box.right
-                                                            ) / 2f /
-                                                            imgWidth
-
-
-                                                val faceCenterY =
-                                                    (
-                                                            box.top +
-                                                                    box.bottom
-                                                            ) / 2f /
-                                                            imgHeight
-
-
-                                                // -------------------------------------------------
-                                                // CENTER CHECK
-                                                // -------------------------------------------------
+                                                val faceCenterX = (box.left + box.right) / 2f / imgWidth
+                                                val faceCenterY = (box.top + box.bottom) / 2f / imgHeight
 
                                                 val isFaceCentered =
-                                                    faceCenterX in
-                                                            centerMinX..centerMaxX &&
-                                                            faceCenterY in
-                                                            centerMinY..centerMaxY
+                                                    faceCenterX in centerMinX..centerMaxX &&
+                                                            faceCenterY in centerMinY..centerMaxY
 
+                                                val fullBitmap = imageProxy.toBitmap()
+                                                val croppedFace = faceClassifier.cropFace(fullBitmap, box)
+                                                val (classIdx, confidence) = faceClassifier.classify(croppedFace)
 
-                                                // -------------------------------------------------
-                                                // CREATE BITMAP
-                                                // -------------------------------------------------
+                                                val timestamp = SimpleDateFormat(
+                                                    "yyyy-MM-dd HH:mm:ss", Locale.getDefault()
+                                                ).format(Date())
 
-                                                val fullBitmap =
-                                                    imageProxy.toBitmap()
+                                                val currentResult = when {
+                                                    !isFaceCentered -> "NOT_CENTERED"
+                                                    confidence < confidenceThreshold -> "NONE"
+                                                    classIdx == 0 -> "A"
+                                                    classIdx == 1 -> "B"
+                                                    else -> "NONE"
+                                                }
 
-
-                                                val croppedFace =
-                                                    faceEmbedder.cropFace(
-                                                        fullBitmap,
-                                                        box
-                                                    )
-
-
-                                                val liveEmbedding =
-                                                    faceEmbedder.getEmbedding(
-                                                        croppedFace
-                                                    )
-
-
-                                                // -------------------------------------------------
-                                                // SIMILARITY
-                                                // -------------------------------------------------
-
-                                                val simA =
-                                                    faceEmbedder.cosineSimilarity(
-                                                        liveEmbedding,
-                                                        classAEmbedding
-                                                    )
-
-
-                                                val simB =
-                                                    faceEmbedder.cosineSimilarity(
-                                                        liveEmbedding,
-                                                        classBEmbedding
-                                                    )
-
-
-                                                val timestamp =
-                                                    SimpleDateFormat(
-                                                        "yyyy-MM-dd HH:mm:ss",
-                                                        Locale.getDefault()
-                                                    ).format(
-                                                        Date()
-                                                    )
-
-
-                                                // -------------------------------------------------
-                                                // AUTHENTICATION DECISION
-                                                // -------------------------------------------------
-
-                                                val currentResult =
-                                                    when {
-
-                                                        !isFaceCentered ->
-                                                            "NOT_CENTERED"
-
-                                                        simA >= threshold ->
-                                                            "A"
-
-                                                        simB >= threshold ->
-                                                            "B"
-
-                                                        else ->
-                                                            "NONE"
-                                                    }
-
-
-                                                // -------------------------------------------------
-                                                // STABILIZATION
-                                                // -------------------------------------------------
-
-                                                if (
-                                                    currentResult ==
-                                                    pendingResult
-                                                ) {
-
+                                                if (currentResult == pendingResult) {
                                                     pendingCount++
-
                                                 } else {
-
-                                                    pendingResult =
-                                                        currentResult
-
-                                                    pendingCount =
-                                                        1
+                                                    pendingResult = currentResult
+                                                    pendingCount = 1
                                                 }
 
+                                                statusText = when {
+                                                    !isFaceCentered -> "Please move your face to the center"
+                                                    else -> "Scanning... confidence=${"%.2f".format(confidence)}"
+                                                }
 
-                                                // -------------------------------------------------
-                                                // STATUS
-                                                // -------------------------------------------------
-
-                                                statusText =
-                                                    when {
-
-                                                        !isFaceCentered ->
-                                                            "Please move your face to the center"
-
-                                                        else ->
-                                                            "Scanning... " +
-                                                                    "simA=${"%.2f".format(simA)} " +
-                                                                    "simB=${"%.2f".format(simB)}"
-                                                    }
-
-
-                                                // -------------------------------------------------
-                                                // AFTER 5 STABLE FRAMES
-                                                // -------------------------------------------------
-
-                                                if (
-                                                    pendingCount >=
-                                                    requiredStableFrames
-                                                ) {
-
-                                                    when (
-                                                        currentResult
-                                                    ) {
-
-                                                        // -----------------------------------------
-                                                        // NOT CENTERED
-                                                        // -----------------------------------------
-
-                                                        "NOT_CENTERED" -> {
-
-                                                            statusText =
-                                                                "Please move your face to the center"
-                                                        }
-
-
-                                                        // -----------------------------------------
-                                                        // CLASS A
-                                                        // -----------------------------------------
-
+                                                if (pendingCount >= requiredStableFrames) {
+                                                    when (currentResult) {
                                                         "A" -> {
-
-                                                            val details =
-                                                                "$timestamp | conf=${"%.2f".format(simA)}"
-
-
-                                                            successDetails =
-                                                                details
-
-
-                                                            logEvent(
-                                                                context,
-                                                                "AUTHENTICATION_SUCCESS | $details"
-                                                            )
-
-
-                                                            // IMPORTANT:
-                                                            // Go to LOGIN screen
-                                                            showLoginScreen =
-                                                                true
+                                                            successDetails = "$timestamp | confidence=${"%.0f".format(confidence * 100)}%"
+                                                            logEvent(context, "AUTHENTICATION_SUCCESS | $successDetails")
+                                                            showSuccessScreen = true
                                                         }
-
-
-                                                        // -----------------------------------------
-                                                        // CLASS B
-                                                        // -----------------------------------------
-
                                                         "B" -> {
-
-                                                            val details =
-                                                                "$timestamp | conf=${"%.2f".format(simB)}"
-
-
-                                                            statusText =
-                                                                "Class B detected\n$details"
-
-
-                                                            logEvent(
-                                                                context,
-                                                                "CLASS_B_DETECTED | $details"
-                                                            )
-
-
-                                                            showRejectedScreen =
-                                                                true
+                                                            val details = "$timestamp | confidence=${"%.0f".format(confidence * 100)}%"
+                                                            statusText = "Class B detected\n$details"
+                                                            logEvent(context, "CLASS_B_ALERT | $details")
+                                                            showAlertScreen = true
                                                         }
-
-
-                                                        // -----------------------------------------
-                                                        // UNKNOWN FACE
-                                                        // -----------------------------------------
-
                                                         else -> {
-
-                                                            statusText =
-                                                                "Face not recognized\n" +
-                                                                        "simA=${"%.2f".format(simA)} " +
-                                                                        "simB=${"%.2f".format(simB)}"
-
-
-                                                            showRejectedScreen =
-                                                                true
+                                                            statusText = "Face not recognized\nconfidence=${"%.2f".format(confidence)}"
+                                                            showNotRecognizedScreen = true
                                                         }
                                                     }
                                                 }
 
-
-                                            } catch (
-                                                e: Exception
-                                            ) {
-
-                                                statusText =
-                                                    "Processing..."
+                                            } catch (e: Exception) {
+                                                statusText = "Processing..."
                                             }
 
-
                                         } else {
-
-                                            // -------------------------------------------------
-                                            // NO FACE
-                                            // -------------------------------------------------
-
-                                            faceBox =
-                                                null
-
-                                            pendingResult =
-                                                null
-
-                                            pendingCount =
-                                                0
-
-                                            statusText =
-                                                "No face detected"
+                                            faceBox = null
+                                            pendingResult = null
+                                            pendingCount = 0
+                                            statusText = "No face detected"
                                         }
                                     }
-
                                     .addOnCompleteListener {
-
                                         imageProxy.close()
                                     }
 
-
                             } else {
-
                                 imageProxy.close()
                             }
                         }
 
-
-                        // -------------------------------------------------
-                        // CAMERA SELECTOR
-                        // -------------------------------------------------
-
-                        val cameraSelector =
-                            CameraSelector.DEFAULT_BACK_CAMERA
-
-
-                        // -------------------------------------------------
-                        // START CAMERA
-                        // -------------------------------------------------
+                        val cameraSelector = CameraSelector.DEFAULT_BACK_CAMERA
 
                         cameraProvider.unbindAll()
-
                         cameraProvider.bindToLifecycle(
-                            lifecycleOwner,
-                            cameraSelector,
-                            preview,
-                            imageAnalysis
+                            lifecycleOwner, cameraSelector, preview, imageAnalysis
                         )
 
                     }, ContextCompat.getMainExecutor(ctx))
-
 
                     previewView
                 }
             )
 
-
             // ---------------------------------------------------------
             // GREEN FACE BOX
             // ---------------------------------------------------------
-
-            Canvas(
-                modifier =
-                    Modifier.fillMaxSize()
-            ) {
-
+            Canvas(modifier = Modifier.fillMaxSize()) {
                 faceBox?.let { fb ->
-
-                    val left =
-                        fb.left * size.width
-
-                    val top =
-                        fb.top * size.height
-
-                    val right =
-                        fb.right * size.width
-
-                    val bottom =
-                        fb.bottom * size.height
-
+                    val left = fb.left * size.width
+                    val top = fb.top * size.height
+                    val right = fb.right * size.width
+                    val bottom = fb.bottom * size.height
 
                     drawRect(
-
-                        color =
-                            Color.Green,
-
-                        topLeft =
-                            Offset(
-                                left,
-                                top
-                            ),
-
-                        size =
-                            Size(
-                                right - left,
-                                bottom - top
-                            ),
-
-                        style =
-                            Stroke(
-                                width = 6f
-                            )
+                        color = Color.Green,
+                        topLeft = Offset(left, top),
+                        size = Size(right - left, bottom - top),
+                        style = Stroke(width = 6f)
                     )
                 }
             }
 
-
             // ---------------------------------------------------------
             // STATUS TEXT
             // ---------------------------------------------------------
-
             Text(
-
-                text =
-                    statusText,
-
-                modifier =
-                    Modifier
-                        .align(
-                            Alignment.TopCenter
-                        )
-                        .padding(
-                            top = 40.dp
-                        )
+                text = statusText,
+                modifier = Modifier.align(Alignment.TopCenter).padding(top = 40.dp)
             )
         }
     }
@@ -1271,20 +441,10 @@ fun FaceAuthScreen() {
 
 
 // -------------------------------------------------------------
-// LOAD IMAGE FROM ASSETS
+// LOAD IMAGE FROM ASSETS  (kept in case you still want it elsewhere)
 // -------------------------------------------------------------
-
-fun loadBitmapFromAssets(
-    context: Context,
-    path: String
-): Bitmap {
-
-    val inputStream =
-        context.assets.open(path)
-
-    return BitmapFactory
-        .decodeStream(inputStream)
-        ?: throw IllegalStateException(
-            "Could not load image: $path"
-        )
+fun loadBitmapFromAssets(context: Context, path: String): Bitmap {
+    val inputStream = context.assets.open(path)
+    return BitmapFactory.decodeStream(inputStream)
+        ?: throw IllegalStateException("Could not load image: $path")
 }
