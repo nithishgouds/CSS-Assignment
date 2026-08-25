@@ -1,0 +1,51 @@
+{
+  "model_name": "face_classifier_v1",
+  "version": "1.0",
+  "created_date": "2026-08-25",
+  "input": {
+    "shape": [
+      1,
+      512
+    ],
+    "dtype": "float32",
+    "description": "ArcFace embedding (buffalo_l model)"
+  },
+  "output": {
+    "shape": [
+      1,
+      2
+    ],
+    "dtype": "float32",
+    "type": "raw_logits",
+    "note": "Apply softmax to get probabilities"
+  },
+  "classes": {
+    "0": "Class A (AUTHORIZED) - Team members",
+    "1": "Class B (TARGET) - Professor"
+  },
+  "unknown_detection": {
+    "method": "similarity_check",
+    "reference_file": "class_a_references.npy",
+    "num_references": 100,
+    "min_confidence": 0.85,
+    "min_similarity": 0.3
+  },
+  "performance": {
+    "test_accuracy": 1.0,
+    "test_samples": 99,
+    "confusion_matrix": [
+      [
+        50,
+        0
+      ],
+      [
+        0,
+        49
+      ]
+    ]
+  },
+  "quantization": {
+    "applied": false,
+    "precision": "float32"
+  }
+}
